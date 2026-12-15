@@ -14,7 +14,8 @@ const THINKING_OPTIONS: (Record<string, unknown> | null)[] = [
   { thinkingLevel: 'low' },
   null,
 ]
-const thinkingCache = new Map<string, number>()
+const CACHE_KEY = 'eikaiwa.thinking'
+const thinkingCache = new Map<string, number>(Object.entries(JSON.parse(localStorage.getItem(CACHE_KEY) || '{}')))
 
 function body(system: string, messages: GeminiMessage[], extra: Record<string, unknown>, thinking: Record<string, unknown> | null) {
   const generationConfig: Record<string, unknown> = { ...extra }
@@ -45,7 +46,10 @@ async function call(
       signal,
     })
     if (res.ok) {
-      thinkingCache.set(model, i)
+      if (thinkingCache.get(model) !== i) {
+        thinkingCache.set(model, i)
+        localStorage.setItem(CACHE_KEY, JSON.stringify(Object.fromEntries(thinkingCache)))
+      }
       return res
     }
     lastErr = await res.text()

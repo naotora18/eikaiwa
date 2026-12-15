@@ -155,6 +155,7 @@ export default function Settings() {
           hidden
           onChange={(e) => e.target.files?.[0] && importData(e.target.files[0])}
         />
+        <p className="muted small">アプリの版: {new Date(__BUILD_TIME__).toLocaleString('ja-JP')}</p>
         <p className="muted small">キーはこの端末のブラウザ内（localStorage）にだけ保存され、AzureとGoogle以外には送られません。</p>
       </section>
     </div>
