@@ -38,20 +38,22 @@ async function call(
   messages: GeminiMessage[],
   extra: Record<string, unknown>,
   signal?: AbortSignal,
+  timeoutMs = 15000,
 ) {
   const models = [...new Set([model, s.chatModel, s.judgeModel, 'gemini-flash-latest', 'gemini-flash-lite-latest'])]
   let lastErr: Error | null = null
   for (const m of models) {
     for (let attempt = 0; attempt < 2; attempt++) {
       try {
-        return await callModel(s, m, method, system, messages, extra, signal)
+        return await callModel(s, m, method, system, messages, extra, signal, timeoutMs)
       } catch (e) {
         const err = e as Error & { status?: number }
         if (signal?.aborted) throw err
         lastErr = err
         const busy = err.status === 503 || err.status === 500 || err.status === 502 || err.status === 504 || err.status === 429
         if (!busy && err.status !== 404) throw err
-        if (err.status === 404) break
+        // 見つからない・時間切れは同じモデルで待ち直さず、すぐ次のモデルへ
+        if (err.status === 404 || /時間切れ/.test(err.message)) break
         if (attempt === 0) await sleep(500)
       }
     }
@@ -66,17 +68,36 @@ async function callModel(
   system: string,
   messages: GeminiMessage[],
   extra: Record<string, unknown>,
-  signal?: AbortSignal,
+  signal: AbortSignal | undefined,
+  timeoutMs: number,
 ) {
   const start = thinkingCache.get(model) ?? 0
   let lastErr = ''
   for (let i = start; i < THINKING_OPTIONS.length; i++) {
-    const res = await fetch(`${BASE}/models/${encodeURIComponent(model)}:${method}`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': s.geminiKey.trim() },
-      body: body(system, messages, extra, THINKING_OPTIONS[i]),
-      signal,
-    })
+    // 返事が来ないまま止まらないよう、時間切れを設ける
+    const ctrl = new AbortController()
+    const onAbort = () => ctrl.abort()
+    signal?.addEventListener('abort', onAbort)
+    let timedOut = false
+    const timer = setTimeout(() => {
+      timedOut = true
+      ctrl.abort()
+    }, timeoutMs)
+    let res: Response
+    try {
+      res = await fetch(`${BASE}/models/${encodeURIComponent(model)}:${method}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': s.geminiKey.trim() },
+        body: body(system, messages, extra, THINKING_OPTIONS[i]),
+        signal: ctrl.signal,
+      })
+    } catch (e) {
+      if (timedOut) throw Object.assign(new Error('Geminiから返事がありません（時間切れ）'), { status: 504 })
+      throw e
+    } finally {
+      clearTimeout(timer)
+      signal?.removeEventListener('abort', onAbort)
+    }
     if (res.ok) {
       if (thinkingCache.get(model) !== i) {
         thinkingCache.set(model, i)
@@ -123,6 +144,7 @@ export async function streamChat(
     messages,
     { temperature: 0.9, maxOutputTokens: 200 },
     signal,
+    10000,
   )
   const reader = res.body!.getReader()
   const decoder = new TextDecoder()
@@ -172,12 +194,28 @@ export async function streamChat(
 }
 
 /** JSONで答えを受け取る（添削・判定用） */
-export async function generateJson<T>(s: Settings, system: string, prompt: string, schema: object, model = s.judgeModel): Promise<T> {
-  const res = await call(s, model, 'generateContent', system, [{ role: 'user', text: prompt }], {
-    temperature: 0.2,
-    responseMimeType: 'application/json',
-    responseSchema: schema,
-  })
+export async function generateJson<T>(
+  s: Settings,
+  system: string,
+  prompt: string,
+  schema: object,
+  model = s.judgeModel,
+  timeoutMs = 45000,
+): Promise<T> {
+  const res = await call(
+    s,
+    model,
+    'generateContent',
+    system,
+    [{ role: 'user', text: prompt }],
+    {
+      temperature: 0.2,
+      responseMimeType: 'application/json',
+      responseSchema: schema,
+    },
+    undefined,
+    timeoutMs,
+  )
   const json = await res.json()
   const text = (json.candidates?.[0]?.content?.parts ?? [])
     .filter((p: { thought?: boolean; text?: string }) => !p.thought && p.text)

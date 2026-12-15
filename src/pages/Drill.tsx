@@ -136,7 +136,10 @@ export default function Drill() {
   const onPress = () => {
     if (phase !== 'ask' || !recorder.current) return
     player.stop()
-    recorder.current.begin()
+    // 模範解答の文と単語をヒントとして渡す（似た音の別の単語に聞き違えるのを減らす）
+    const ans = items[idx].answer
+    const words = [...new Set(ans.split(/\s+/).map((w) => w.replace(/[^A-Za-z']/g, '')).filter((w) => w.length > 1))]
+    recorder.current.begin([ans.replace(/[.?!]+$/, ''), ...words])
     setPhase('recording')
   }
 

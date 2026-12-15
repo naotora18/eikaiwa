@@ -93,6 +93,7 @@ const JUDGE_SCHEMA = {
 export async function judgeAnswer(s: Settings, ja: string, model: string, answer: string, grammar?: string) {
   const system = `あなたは瞬間英作文の採点者です。日本語の文を学習者が英語で口頭で言いました。
 - 学習者の答えは音声認識の結果なので、大文字小文字・句読点・数字の書き方の違いは無視する。
+- 音声認識は似た音の別の単語に聞き違えることがある（例: "She plays" → "surprise"）。答えの一部が模範解答と音がよく似ていて、文全体として学習者が正しく言えた可能性が高いなら、その部分は認識ミスとみなして正解にしてよい。その場合 corrected は学習者が言おうとした正しい文にし、feedback_ja で「〜と聞き取られたので、はっきり発音しましょう」と発音に触れる。
 - 意味が日本語と合っていて文法が正しければ、模範解答と違う言い方でも correct=true（例: She found her ring. / She's found her ring.）。
 - 意味が違う、文法の誤りがある、途中で終わっている場合は correct=false。
 - corrected: 学習者の答えを、できるだけ少ない修正で正しい英文にしたもの。正解なら学習者の答えをそのまま（句読点を整える程度）。答えが空や無関係なら模範解答。
@@ -100,5 +101,6 @@ export async function judgeAnswer(s: Settings, ja: string, model: string, answer
   const prompt = `日本語: ${ja}
 模範解答: ${model}${grammar ? `\n文法の主題: ${grammar}` : ''}
 学習者の答え: ${answer || '(無回答)'}`
-  return generateJson<Judgement>(s, system, prompt, JUDGE_SCHEMA)
+  // 判定は速さ重視で会話用モデルを使う（混雑・時間切れのときは自動で別モデルに切り替わる）
+  return generateJson<Judgement>(s, system, prompt, JUDGE_SCHEMA, s.chatModel, 15000)
 }

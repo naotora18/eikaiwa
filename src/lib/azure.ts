@@ -138,6 +138,16 @@ export class RecognitionTurn {
     return this
   }
 
+  /** 言いそうな語句を伝えて聞き取りの精度を上げる（瞬間英作文の模範解答など） */
+  setPhrases(phrases: string[]) {
+    if (this.started || !phrases.length) return
+    try {
+      sdk.PhraseListGrammar.fromRecognizer(this.recognizer).addPhrases(phrases)
+    } catch {
+      /* ignore */
+    }
+  }
+
   start() {
     if (this.started) return
     this.started = true

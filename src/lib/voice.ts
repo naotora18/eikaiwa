@@ -22,10 +22,11 @@ export class Recorder {
     if (!this.next) this.next = new RecognitionTurn(this.settings).prewarm()
   }
 
-  begin() {
+  begin(phrases: string[] = []) {
     this.prepare()
     this.current = this.next
     this.next = null
+    this.current!.setPhrases(phrases)
     this.current!.start()
     const turn = this.current!
     mic.listen((pcm) => turn.write(pcm))
