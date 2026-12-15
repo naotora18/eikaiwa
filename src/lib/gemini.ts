@@ -193,7 +193,50 @@ export async function streamChat(
   return full.trim()
 }
 
-/** JSONで答えを受け取る（添削・判定用） */
+/** SSEの返事から本文のテキストだけを取り出す */
+async function readSse(res: Response, onText: (t: string) => void) {
+  const reader = res.body!.getReader()
+  const decoder = new TextDecoder()
+  let buf = ''
+  const handle = (line: string) => {
+    line = line.trim()
+    if (!line.startsWith('data:')) return
+    try {
+      const json = JSON.parse(line.slice(5))
+      for (const p of json.candidates?.[0]?.content?.parts ?? []) {
+        if (!p.thought && typeof p.text === 'string') onText(p.text)
+      }
+    } catch {
+      /* partial line */
+    }
+  }
+  for (;;) {
+    const { value, done } = await reader.read()
+    if (done) break
+    buf += decoder.decode(value, { stream: true })
+    let idx: number
+    while ((idx = buf.indexOf('\n')) >= 0) {
+      handle(buf.slice(0, idx))
+      buf = buf.slice(idx + 1)
+    }
+  }
+  if (buf) handle(buf)
+}
+
+function withDeadline<T>(p: Promise<T>, ms: number, onTimeout: () => void): Promise<T> {
+  let timer: ReturnType<typeof setTimeout>
+  return Promise.race([
+    p,
+    new Promise<T>((_, reject) => {
+      timer = setTimeout(() => {
+        onTimeout()
+        reject(new Error('Geminiから返事がありません（時間切れ）'))
+      }, ms)
+    }),
+  ]).finally(() => clearTimeout(timer))
+}
+
+/** JSONで答えを受け取る（添削・判定用）。会話と同じストリーミング方式で受け取り、全体に時間制限をかける */
 export async function generateJson<T>(
   s: Settings,
   system: string,
@@ -202,27 +245,43 @@ export async function generateJson<T>(
   model = s.judgeModel,
   timeoutMs = 45000,
 ): Promise<T> {
-  const res = await call(
-    s,
-    model,
-    'generateContent',
-    system,
-    [{ role: 'user', text: prompt }],
-    {
-      temperature: 0.2,
-      responseMimeType: 'application/json',
-      responseSchema: schema,
-    },
-    undefined,
-    timeoutMs,
-  )
-  const json = await res.json()
-  const text = (json.candidates?.[0]?.content?.parts ?? [])
-    .filter((p: { thought?: boolean; text?: string }) => !p.thought && p.text)
-    .map((p: { text: string }) => p.text)
-    .join('')
-  if (!text) throw new Error('Geminiから空の返事が返りました')
-  return JSON.parse(text) as T
+  const attempt = async (useSchema: boolean, m: string) => {
+    const ctrl = new AbortController()
+    return withDeadline(
+      (async () => {
+        const res = await call(
+          s,
+          m,
+          'streamGenerateContent?alt=sse',
+          system,
+          [{ role: 'user', text: useSchema ? prompt : `${prompt}\n\n次のJSONスキーマに合うJSONだけを出力してください: ${JSON.stringify(schema)}` }],
+          useSchema
+            ? { temperature: 0.2, responseMimeType: 'application/json', responseSchema: schema }
+            : { temperature: 0.2, responseMimeType: 'application/json' },
+          ctrl.signal,
+          timeoutMs,
+        )
+        let text = ''
+        await readSse(res, (t) => (text += t))
+        text = text.trim().replace(/^```(?:json)?\s*/i, '').replace(/```$/, '')
+        if (!text) throw new Error('Geminiから空の返事が返りました')
+        return JSON.parse(text) as T
+      })(),
+      timeoutMs,
+      () => ctrl.abort(),
+    )
+  }
+  try {
+    return await attempt(true, model)
+  } catch (e) {
+    // スキーマ指定が合わない・時間切れ・壊れたJSONのときは、指定を外して別モデルで1回だけやり直す
+    const other = model === s.chatModel ? s.judgeModel : s.chatModel
+    try {
+      return await attempt(false, other)
+    } catch {
+      throw e
+    }
+  }
 }
 
 export async function listModels(s: Settings): Promise<string[]> {
