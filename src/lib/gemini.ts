@@ -49,8 +49,8 @@ async function call(
       return res
     }
     lastErr = await res.text()
-    // 考える時間の指定が原因のときだけ別の指定で再試行する
-    if (res.status === 400 && /think/i.test(lastErr)) continue
+    // キー以外の 400 は「考える時間」の指定が合わないことが多いので、別の指定で再試行する
+    if (res.status === 400 && !/API.?key/i.test(lastErr)) continue
     throw new Error(geminiError(res.status, lastErr))
   }
   throw new Error(geminiError(400, lastErr))
