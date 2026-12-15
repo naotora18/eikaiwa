@@ -27,7 +27,39 @@ function body(system: string, messages: GeminiMessage[], extra: Record<string, u
   })
 }
 
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
+
+/** 混雑（503など）のときは少し待って再試行し、それでもだめなら別のモデルに切り替える */
 async function call(
+  s: Settings,
+  model: string,
+  method: string,
+  system: string,
+  messages: GeminiMessage[],
+  extra: Record<string, unknown>,
+  signal?: AbortSignal,
+) {
+  const models = [...new Set([model, s.chatModel, s.judgeModel, 'gemini-flash-latest', 'gemini-flash-lite-latest'])]
+  let lastErr: Error | null = null
+  for (const m of models) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        return await callModel(s, m, method, system, messages, extra, signal)
+      } catch (e) {
+        const err = e as Error & { status?: number }
+        if (signal?.aborted) throw err
+        lastErr = err
+        const busy = err.status === 503 || err.status === 500 || err.status === 502 || err.status === 504 || err.status === 429
+        if (!busy && err.status !== 404) throw err
+        if (err.status === 404) break
+        if (attempt === 0) await sleep(500)
+      }
+    }
+  }
+  throw lastErr ?? new Error('Geminiに接続できませんでした')
+}
+
+async function callModel(
   s: Settings,
   model: string,
   method: string,
@@ -55,9 +87,9 @@ async function call(
     lastErr = await res.text()
     // キー以外の 400 は「考える時間」の指定が合わないことが多いので、別の指定で再試行する
     if (res.status === 400 && !/API.?key/i.test(lastErr)) continue
-    throw new Error(geminiError(res.status, lastErr))
+    throw Object.assign(new Error(geminiError(res.status, lastErr)), { status: res.status })
   }
-  throw new Error(geminiError(400, lastErr))
+  throw Object.assign(new Error(geminiError(400, lastErr)), { status: 400 })
 }
 
 function geminiError(status: number, text: string) {
@@ -71,6 +103,7 @@ function geminiError(status: number, text: string) {
   if (status === 403) return 'GeminiのAPIキーが使えません（権限エラー）: ' + msg
   if (status === 404) return 'Geminiのモデル名が見つかりません。設定画面の「モデル一覧」から選び直してください: ' + msg
   if (status === 429) return 'Geminiの利用上限に達しました。少し待ってから試してください'
+  if (status === 503) return 'Geminiが混み合っています。少し待ってからもう一度試してください'
   return `Gemini エラー (${status}): ${msg}`
 }
 
