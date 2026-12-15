@@ -207,16 +207,25 @@ export default function FreeTalk() {
     return (
       <div className="page">
         <Header title="フリートーク" />
-        {missing.length > 0 && <p className="warn">設定画面で {missing.join('・')} のキーを入力してください。</p>}
-        {error && <p className="error">{error}</p>}
-        <p className="muted">話題を選ぶと、AIから話しかけてきます。最大10分。マイクボタンを押している間だけ録音されます。</p>
+        {missing.length > 0 && <p className="banner warn">設定画面で {missing.join('・')} のキーを入力してください。</p>}
+        {error && <p className="banner error">{error}</p>}
+        <div className="partner">
+          <div className="avatar big">A</div>
+          <div>
+            <div className="partner-name">Andrew</div>
+            <div className="partner-sub">アメリカ出身・30代。気軽な日常会話の相手です</div>
+          </div>
+        </div>
+        <h2 className="section-title">話題を選ぶ</h2>
         <div className="topic-grid">
           {TOPICS.map((t) => (
             <button key={t.id} className="topic" disabled={missing.length > 0 || !!topic} onClick={() => start(t)}>
-              {t.label}
+              <span className="topic-emoji">{t.emoji}</span>
+              <span>{t.label}</span>
             </button>
           ))}
         </div>
+        <p className="note">最大10分。マイクボタンを押している間だけ録音されます。終了すると、あなたの発言を添削します。</p>
       </div>
     )
   }
@@ -224,18 +233,25 @@ export default function FreeTalk() {
   const mm = Math.floor(remaining / 60000)
   const ss = Math.floor((remaining % 60000) / 1000)
   const statusText: Record<Status, string> = {
-    idle: 'あなたの番です',
-    thinking: 'AIが考えています…',
-    speaking: 'AIが話しています（押すと割り込めます）',
+    idle: 'あなたの番です・押して話す',
+    thinking: 'Andrew が考えています…',
+    speaking: 'Andrew が話しています（押すと割り込めます）',
     recording: '録音中…',
     recognizing: '聞き取り中…',
   }
 
   return (
     <div className="page talk">
-      <header className="header">
-        <span className="timer">
-          {topic.label}・残り {mm}:{String(ss).padStart(2, '0')}
+      <header className="talk-head">
+        <div className="avatar">A</div>
+        <div className="talk-title">
+          <div className="partner-name">Andrew</div>
+          <div className="partner-sub">
+            {topic.emoji} {topic.label}
+          </div>
+        </div>
+        <span className={`timer ${remaining < 60000 ? 'low' : ''}`}>
+          {mm}:{String(ss).padStart(2, '0')}
         </span>
         <button className="end" onClick={finish}>
           終了
@@ -245,19 +261,32 @@ export default function FreeTalk() {
         {turns
           .filter((t) => t.text)
           .map((t, i) => (
-            <div key={i} className={`bubble ${t.role}`}>
-              {t.text}
+            <div key={i} className={`msg ${t.role}`}>
+              {t.role === 'ai' && <div className="avatar small">A</div>}
+              <div className={`bubble ${t.role}`}>{t.text}</div>
             </div>
           ))}
-        {status === 'thinking' && <div className="bubble ai typing">…</div>}
+        {status === 'thinking' && (
+          <div className="msg ai">
+            <div className="avatar small">A</div>
+            <div className="bubble ai typing">
+              <span />
+              <span />
+              <span />
+            </div>
+          </div>
+        )}
       </div>
       <div className="talk-bottom">
-        {error && <p className="error small">{error}</p>}
-        <div className="status">
-          {statusText[status]}
-          {latency !== null && <span className="latency">前回の応答 {latency.toFixed(1)}秒</span>}
-        </div>
-        <HoldButton onStart={onPress} onEnd={onRelease} active={status === 'recording'} disabled={status === 'recognizing'} />
+        {error && <p className="banner error small">{error}</p>}
+        {latency !== null && <div className="latency">前回の応答 {latency.toFixed(1)} 秒</div>}
+        <HoldButton
+          onStart={onPress}
+          onEnd={onRelease}
+          active={status === 'recording'}
+          disabled={status === 'recognizing'}
+          label={statusText[status]}
+        />
       </div>
     </div>
   )

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
+import { IconRetry } from '../components/icons'
 import { DiffText, Header, HoldButton, SpeakButton, Spinner, useNow } from '../components/ui'
 import { player } from '../lib/audio'
 import { assessScripted } from '../lib/azure'
@@ -19,6 +20,7 @@ interface Item {
 }
 
 interface Result {
+  attempt: number
   transcript: string
   pron: PronScore | null
   timedOut: boolean
@@ -27,6 +29,9 @@ interface Result {
 }
 
 type Phase = 'loading' | 'start' | 'ask' | 'recording' | 'recognizing' | 'shown' | 'saving'
+
+// 模範解答どおりの文でも、お手本と比べた発音がこの点数未満なら「言えていない」とみなす
+const MIN_SCRIPTED_ACCURACY = 50
 
 export default function Drill() {
   const params = useParams()
@@ -44,6 +49,7 @@ export default function Drill() {
   const recorder = useRef<Recorder | null>(null)
   const pending = useRef<Promise<void>[]>([])
   const resultsRef = useRef<Result[]>([])
+  const attemptRef = useRef(0)
 
   const missing = missingKeys(settings)
 
@@ -64,7 +70,9 @@ export default function Drill() {
     }
   }, [mode, level])
 
-  const setResult = (i: number, patch: Partial<Result>) => {
+  /** attempt が違う（言い直し前の）結果は捨てる */
+  const setResult = (i: number, patch: Partial<Result>, attempt?: number) => {
+    if (attempt !== undefined && resultsRef.current[i]?.attempt !== attempt) return
     const next = [...resultsRef.current]
     next[i] = { ...next[i], ...patch }
     resultsRef.current = next
@@ -95,39 +103,53 @@ export default function Drill() {
     if (settings.autoPlayAnswer) speak(settings, items[i].answer).catch(() => {})
   }
 
-  const judge = (i: number, transcript: string, pcm?: Int16Array) => {
+  const judge = (i: number, attempt: number, transcript: string, pron: PronScore | null, pcm?: Int16Array) => {
     const item = items[i]
+    const wordScores = pron?.words.map((w) => `${w.word}(${w.accuracy})`).join(' ')
     const p = (async () => {
-      const tasks: Promise<unknown>[] = [
-        judgeAnswer(settings, item.ja, item.answer, transcript, item.grammar)
-          .then((j) => setResult(i, { judgement: j }))
-          .catch((e) => setResult(i, { judgeError: (e as Error).message })),
-      ]
-      // 模範解答と同じ文を言えたときは、模範解答をお手本にして採点し直す（完全さも出る）
-      if (pcm && pcm.length && sameSentence(transcript, item.answer)) {
-        tasks.push(
-          assessScripted(settings, pcm, item.answer)
-            .then((pron) => pron && setResult(i, { pron }))
-            .catch(() => {}),
-        )
+      const scripted =
+        pcm && pcm.length && sameSentence(transcript, item.answer)
+          ? assessScripted(settings, pcm, item.answer).catch(() => null)
+          : Promise.resolve(null)
+      let judgement: Judgement | undefined
+      let judgeError: string | undefined
+      try {
+        judgement = await judgeAnswer(settings, item.ja, item.answer, transcript, item.grammar, wordScores)
+      } catch (e) {
+        judgeError = (e as Error).message
       }
-      await Promise.all(tasks)
+      // 模範解答と同じ文に聞こえたときは、模範解答をお手本にして発音を採点し直す
+      const sp = await scripted
+      if (sp) {
+        if (judgement?.correct && sp.accuracy < MIN_SCRIPTED_ACCURACY) {
+          judgement = {
+            correct: false,
+            corrected: item.answer,
+            feedback_ja: `文は合っていますが、お手本と比べた発音が${sp.accuracy}点と低く、正しく言えていない可能性があります。赤い単語をはっきり発音しましょう。`,
+          }
+        }
+        setResult(i, { pron: sp }, attempt)
+      }
+      setResult(i, judgement ? { judgement } : { judgeError }, attempt)
     })()
     pending.current.push(p)
   }
 
   const timeout = () => {
+    const attempt = ++attemptRef.current
     setResult(idx, {
+      attempt,
       transcript: '',
       pron: null,
       timedOut: true,
       judgement: { correct: false, corrected: '', feedback_ja: '時間切れでした。模範解答を声に出して練習しましょう。' },
+      judgeError: undefined,
     })
     showAnswer(idx)
   }
 
   // 制限時間
-  const remaining = phase === 'ask' ? Math.max(0, settings.timeLimit * 1000 - (now - askedAt)) : 0
+  const remaining = phase === 'ask' ? Math.max(0, settings.timeLimit * 1000 - (now - askedAt)) : settings.timeLimit * 1000
   useEffect(() => {
     if (phase === 'ask' && askedAt && remaining === 0) timeout()
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -136,10 +158,7 @@ export default function Drill() {
   const onPress = () => {
     if (phase !== 'ask' || !recorder.current) return
     player.stop()
-    // 模範解答の文と単語をヒントとして渡す（似た音の別の単語に聞き違えるのを減らす）
-    const ans = items[idx].answer
-    const words = [...new Set(ans.split(/\s+/).map((w) => w.replace(/[^A-Za-z']/g, '')).filter((w) => w.length > 1))]
-    recorder.current.begin([ans.replace(/[.?!]+$/, ''), ...words])
+    recorder.current.begin()
     setPhase('recording')
   }
 
@@ -155,9 +174,16 @@ export default function Drill() {
       return
     }
     setError('')
-    setResult(i, { transcript: r.text, pron: r.pron, timedOut: false })
-    judge(i, r.text, r.pcm)
+    const attempt = ++attemptRef.current
+    setResult(i, { attempt, transcript: r.text, pron: r.pron, timedOut: false, judgement: undefined, judgeError: undefined })
+    judge(i, attempt, r.text, r.pron, r.pcm)
     showAnswer(i)
+  }
+
+  /** 聞き取りがおかしかったときに、同じ問題を言い直す */
+  const retry = () => {
+    setResult(idx, { attempt: ++attemptRef.current, transcript: '', pron: null, timedOut: true, judgement: undefined, judgeError: undefined })
+    ask(idx)
   }
 
   const next = () => {
@@ -220,31 +246,42 @@ export default function Drill() {
     navigate(`/drill-result/${sessionId}`, { replace: true })
   }
 
-  const title = mode === 'instant' ? `瞬間英作文 Lv${level}` : '復習'
+  const title = mode === 'instant' ? `Lv${level}・${LEVELS.find((l) => l.level === level)?.grammar ?? ''}` : '復習'
   const back = mode === 'instant' ? '/instant' : '/'
 
-  if (phase === 'loading') return <div className="page"><Header title={title} back={back} /></div>
+  if (phase === 'loading')
+    return (
+      <div className="page">
+        <Header title={title} back={back} close />
+      </div>
+    )
 
   if (!items.length)
     return (
       <div className="page">
-        <Header title={title} back={back} />
-        <p className="muted center">{mode === 'review' ? '今日の復習はありません。' : '問題がありません。'}</p>
+        <Header title={title} back={back} close />
+        <div className="empty">
+          <div className="empty-icon">🎉</div>
+          <p>{mode === 'review' ? '今日の復習はありません。' : '問題がありません。'}</p>
+        </div>
       </div>
     )
 
   if (phase === 'start')
     return (
       <div className="page">
-        <Header title={title} back={back} />
-        {missing.length > 0 && <p className="warn">設定画面で {missing.join('・')} のキーを入力してください。</p>}
-        {error && <p className="error">{error}</p>}
-        <div className="start-box">
-          <p>
-            {items.length}問。日本語を見たら、マイクボタンを押している間に英語で言ってください。
-            制限時間は{settings.timeLimit}秒です。
-          </p>
-          <button className="btn primary" disabled={missing.length > 0} onClick={begin}>
+        <Header title={title} back={back} close />
+        {missing.length > 0 && <p className="banner warn">設定画面で {missing.join('・')} のキーを入力してください。</p>}
+        {error && <p className="banner error">{error}</p>}
+        <div className="start-card">
+          <div className="start-num">{items.length}</div>
+          <div className="start-unit">問</div>
+          <ul className="howto">
+            <li>日本語が出たら、マイクボタンを押している間に英語で言う</li>
+            <li>制限時間は {settings.timeLimit} 秒</li>
+            <li>聞き取りがおかしいときは「言い直す」</li>
+          </ul>
+          <button className="btn primary big" disabled={missing.length > 0} onClick={begin}>
             スタート
           </button>
         </div>
@@ -261,58 +298,67 @@ export default function Drill() {
 
   const item = items[idx]
   const r = results[idx]
+  const judging = r && !r.timedOut && !r.judgement && !r.judgeError
   return (
     <div className="page drill">
-      <Header title={title} back={back} />
-      <div className="progress-bar">
-        <div style={{ width: `${(idx / items.length) * 100}%` }} />
+      <Header title={title} back={back} close />
+      <div className="segments">
+        {items.map((_, i) => {
+          const ri = results[i]
+          const cls = i === idx ? 'now' : ri?.judgement ? (ri.judgement.correct ? 'ok' : 'ng') : i < idx ? 'done' : ''
+          return <span key={i} className={cls} />
+        })}
       </div>
-      <div className="q-count">
-        {idx + 1} / {items.length}
-      </div>
-      <div className="q-ja">{item.ja}</div>
-      {phase === 'ask' && (
-        <div className="countdown">
-          <div className="countdown-bar" style={{ width: `${(remaining / (settings.timeLimit * 1000)) * 100}%` }} />
-          <span>{Math.ceil(remaining / 1000)}</span>
+      <div className="q-card">
+        <div className="q-meta">
+          問題 {idx + 1} / {items.length}
         </div>
-      )}
-      {error && <p className="error small">{error}</p>}
+        <div className="q-ja">{item.ja}</div>
+      </div>
+      {error && <p className="banner error small">{error}</p>}
       {phase === 'shown' && r && (
-        <div className="answer-box">
-          <div className="row">
-            <span className="label">あなた</span>
-            <span>
+        <div className={`answer-card ${r.judgement ? (r.judgement.correct ? 'is-ok' : 'is-ng') : ''}`}>
+          {r.judgement && (
+            <div className={`verdict ${r.judgement.correct ? 'ok' : 'ng'}`}>
+              <span className="verdict-mark">{r.judgement.correct ? '◯' : '✕'}</span>
+              {r.judgement.correct ? '正解' : '不正解'}
+            </div>
+          )}
+          {judging && <Spinner text="判定中…" />}
+          <div className="ans-row">
+            <span className="tag">あなた</span>
+            <span className="ans-text">
               {r.timedOut ? (
                 <i className="muted">時間切れ</i>
-              ) : r.judgement && !r.judgement.correct ? (
+              ) : r.judgement && !r.judgement.correct && r.judgement.corrected ? (
                 <DiffText before={r.transcript} after={r.judgement.corrected} />
               ) : (
                 r.transcript
               )}
             </span>
           </div>
-          <div className="row">
-            <span className="label">模範解答</span>
-            <span className="model">
-              <SpeakButton text={item.answer} /> {item.answer}
+          <div className="ans-row">
+            <span className="tag good">模範解答</span>
+            <span className="ans-text model">
+              {item.answer} <SpeakButton text={item.answer} />
             </span>
           </div>
-          {!r.judgement && !r.judgeError && <Spinner text="判定中…" />}
-          {r.judgeError && <p className="error small">判定できませんでした: {r.judgeError}</p>}
-          {r.judgement && (
-            <div className={`verdict ${r.judgement.correct ? 'ok' : 'ng'}`}>
-              {r.judgement.correct ? '⭕ 正解' : '❌ 不正解'}
-              <div className="explain">{r.judgement.feedback_ja}</div>
-            </div>
-          )}
+          {r.judgeError && <p className="banner error small">判定できませんでした: {r.judgeError}</p>}
+          {r.judgement && <div className="explain">{r.judgement.feedback_ja}</div>}
         </div>
       )}
       <div className="drill-bottom">
         {phase === 'shown' ? (
-          <button className="btn primary big" onClick={next}>
-            {idx + 1 < items.length ? '次へ' : '結果を見る'}
-          </button>
+          <div className="shown-actions">
+            {!r?.timedOut && (
+              <button className="btn ghost" onClick={retry}>
+                <IconRetry size={18} /> 言い直す
+              </button>
+            )}
+            <button className="btn primary grow" onClick={next}>
+              {idx + 1 < items.length ? '次へ' : '結果を見る'}
+            </button>
+          </div>
         ) : (
           <>
             <HoldButton
@@ -320,13 +366,14 @@ export default function Drill() {
               onEnd={onRelease}
               active={phase === 'recording'}
               disabled={phase === 'recognizing'}
+              progress={phase === 'ask' ? remaining / (settings.timeLimit * 1000) : undefined}
+              label={phase === 'recognizing' ? '聞き取り中…' : `残り ${Math.ceil(remaining / 1000)} 秒・押して話す`}
             />
             {phase === 'ask' && (
               <button className="link-btn" onClick={timeout}>
                 わからない（答えを見る）
               </button>
             )}
-            {phase === 'recognizing' && <Spinner text="聞き取り中…" />}
           </>
         )}
       </div>

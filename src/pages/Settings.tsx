@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { Header } from '../components/ui'
+import { TabPage } from '../components/ui'
 import { player, unlockAudio } from '../lib/audio'
 import { synthesize } from '../lib/azure'
 import { exportAll, importAll } from '../lib/db'
@@ -68,11 +68,12 @@ export default function Settings() {
   }
 
   return (
-    <div className="page">
-      <Header title="設定" />
-      {msg && <p className={msg.startsWith('✗') ? 'error' : 'notice'}>{msg}</p>}
+    <TabPage>
+      <h1 className="page-title">設定</h1>
+      {msg && <p className={`banner ${msg.startsWith('✗') ? 'error' : msg.startsWith('✓') ? 'ok' : 'info'}`}>{msg}</p>}
 
       <section className="settings">
+        <div className="group">
         <h2>Azure Speech（聞き取り・発音採点・読み上げ）</h2>
         <label>
           キー
@@ -90,6 +91,8 @@ export default function Settings() {
           接続テスト
         </button>
 
+        </div>
+        <div className="group">
         <h2>Gemini（会話・添削）</h2>
         <label>
           APIキー
@@ -115,6 +118,8 @@ export default function Settings() {
           モデルを初期値に戻す
         </button>
 
+        </div>
+        <div className="group">
         <h2>練習</h2>
         <label>
           英語の種類
@@ -138,6 +143,8 @@ export default function Settings() {
           答えた後に模範解答を自動で読み上げる
         </label>
 
+        </div>
+        <div className="group">
         <h2>バックアップ</h2>
         <p className="muted small">学習データはこの端末のブラウザ内にだけ保存されます。月に1回は書き出してください。</p>
         <div className="actions">
@@ -155,9 +162,10 @@ export default function Settings() {
           hidden
           onChange={(e) => e.target.files?.[0] && importData(e.target.files[0])}
         />
+        </div>
         <p className="muted small">アプリの版: {new Date(__BUILD_TIME__).toLocaleString('ja-JP')}</p>
         <p className="muted small">キーはこの端末のブラウザ内（localStorage）にだけ保存され、AzureとGoogle以外には送られません。</p>
       </section>
-    </div>
+    </TabPage>
   )
 }

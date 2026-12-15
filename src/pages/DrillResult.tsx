@@ -1,6 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useParams } from 'react-router-dom'
-import { DiffText, Header, PronWords, SpeakButton } from '../components/ui'
+import { DiffText, Header, PronWords, Ring, SpeakButton } from '../components/ui'
 import { db } from '../lib/db'
 import { LEVELS, PASS_SCORE } from '../lib/questions'
 
@@ -16,13 +16,11 @@ export default function DrillResult() {
 
   return (
     <div className="page">
-      <Header title={isInstant ? `Lv${session.level} の結果` : '復習の結果'} back={isInstant ? '/instant' : '/'} />
+      <Header title={isInstant ? `Lv${session.level} の結果` : '復習の結果'} back={isInstant ? '/instant' : '/'} close />
       <div className="result-head">
-        <div className="big-score">
-          {session.correctCount} <small>/ {session.total}</small>
-        </div>
+        <Ring value={session.correctCount ?? 0} max={session.total || 1} size={120} label={`${session.correctCount}/${session.total}`} />
         {isInstant && (
-          <div className={passed ? 'ok' : 'muted'}>
+          <div className={`result-msg ${passed ? 'ok' : 'muted'}`}>
             {passed
               ? hasNext
                 ? `合格！ Lv${(session.level ?? 0) + 1} が開きました`
@@ -40,10 +38,10 @@ export default function DrillResult() {
         {utts.map((u) => (
           <div key={u.id} className={`card ${u.correct ? '' : 'has-error'}`}>
             <div className="q-head">
-              <span className={u.correct ? 'ok' : 'ng'}>{u.correct ? '⭕' : '❌'}</span> {u.ja}
+              <span className={`mark ${u.correct ? 'ok' : 'ng'}`}>{u.correct ? '◯' : '✕'}</span> {u.ja}
             </div>
-            <div className="row">
-              <span className="label">あなた</span>
+            <div className="ans-row">
+              <span className="tag">あなた</span>
               <span>
                 {u.timedOut ? (
                   <i className="muted">時間切れ</i>
@@ -54,13 +52,13 @@ export default function DrillResult() {
                 )}
               </span>
             </div>
-            <div className="row">
-              <span className="label">模範解答</span>
-              <span className="model">
-                <SpeakButton text={u.answer ?? ''} /> {u.answer}
+            <div className="ans-row">
+              <span className="tag good">模範解答</span>
+              <span className="ans-text model">
+                {u.answer} <SpeakButton text={u.answer ?? ''} />
               </span>
             </div>
-            {u.explanation && <div className="explain">💡 {u.explanation}</div>}
+            {u.explanation && <div className="explain">{u.explanation}</div>}
             {u.pron && (
               <>
                 <PronWords words={u.pron.words} />

@@ -95,14 +95,14 @@ export default function TalkResult() {
 
   return (
     <div className="page">
-      <Header title="添削結果" back="/" />
-      <p className="muted">
+      <Header title="添削結果" back="/" close />
+      <p className="sub-head">
         {new Date(session.startedAt).toLocaleString('ja-JP')}・{session.topic}
       </p>
       {session.status === 'done' && <Scores pron={overall} grammarErrors={session.grammarErrors} />}
       {session.status !== 'done' && !error && <Spinner text="添削しています…" />}
       {error && (
-        <div className="error">
+        <div className="banner error">
           添削に失敗しました: {error}
           <button className="btn small" onClick={correct}>
             もう一度
@@ -113,15 +113,15 @@ export default function TalkResult() {
         <span className="d-del">間違い</span> <span className="d-add">修正</span>
         <span className="pw good">80+</span>
         <span className="pw mid">60-79</span>
-        <span className="pw bad">-59</span>
-        <small>単語をタップで音素ごとの点数</small>
+        <span className="pw bad">〜59</span>
       </div>
       <div className="convo">
         {(session.messages ?? []).map((m, i) => {
           if (m.role === 'ai')
             return (
-              <div key={i} className="bubble ai">
-                {m.text}
+              <div key={i} className="msg ai">
+                <div className="avatar small">A</div>
+                <div className="bubble ai">{m.text}</div>
               </div>
             )
           const u = m.utteranceId !== undefined ? uttById.get(m.utteranceId) : undefined
@@ -129,7 +129,7 @@ export default function TalkResult() {
           const inReview = reviewKeys?.has(`ft-${u.id}`)
           return (
             <div key={i} className={`card mine ${u.hasError ? 'has-error' : ''}`}>
-              <div className="label">あなた</div>
+              <div className="tag">あなた</div>
               <div className="said">
                 {u.hasError && u.corrected ? <DiffText before={u.transcript} after={u.corrected} /> : u.transcript}
               </div>
@@ -139,8 +139,8 @@ export default function TalkResult() {
                   <span>{u.corrected}</span>
                 </div>
               )}
-              {u.explanation && <div className="explain">💡 {u.explanation}</div>}
-              {session.status === 'done' && !u.hasError && <div className="ok">✓ 文法OK</div>}
+              {u.explanation && <div className="explain">{u.explanation}</div>}
+              {session.status === 'done' && !u.hasError && <div className="ok-chip">文法OK</div>}
               {u.pron && (
                 <>
                   <PronWords words={u.pron.words} />

@@ -34,6 +34,8 @@ class Mic {
   private preRoll: Int16Array[] = []
   private preRollSamples = 0
   private listener: ((pcm: Int16Array) => void) | null = null
+  /** 直近の入力音量（0〜1）。録音ボタンの波紋表示に使う */
+  level = 0
 
   get active() {
     return !!this.stream
@@ -51,6 +53,9 @@ class Mic {
     const inRate = c.sampleRate
     this.node.onaudioprocess = (e) => {
       const input = e.inputBuffer.getChannelData(0)
+      let sum = 0
+      for (let i = 0; i < input.length; i += 4) sum += input[i] * input[i]
+      this.level = Math.min(1, Math.sqrt(sum / (input.length / 4)) * 6)
       const pcm = downsample(input, inRate)
       if (this.listener) {
         this.listener(pcm)
@@ -82,6 +87,7 @@ class Mic {
   }
 
   close() {
+    this.level = 0
     this.listener = null
     this.node?.disconnect()
     this.source?.disconnect()

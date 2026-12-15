@@ -3,16 +3,16 @@ import { generateJson } from './gemini'
 import type { Settings } from './settings'
 
 export const TOPICS = [
-  { id: 'random', label: 'おまかせ', en: 'anything casual you think is fun to talk about' },
-  { id: 'weekend', label: '週末の予定', en: 'weekend plans and what the user did last weekend' },
-  { id: 'food', label: '食べ物', en: 'food, cooking, and favorite restaurants' },
-  { id: 'travel', label: '旅行', en: 'travel experiences and places the user wants to visit' },
-  { id: 'hobby', label: '趣味', en: 'hobbies and free time' },
-  { id: 'movies', label: '映画・ドラマ', en: 'movies, TV shows, and music' },
-  { id: 'daily', label: '今日の出来事', en: "the user's day today" },
-  { id: 'family', label: '家族・友達', en: 'family and friends' },
-  { id: 'shopping', label: '買い物', en: 'shopping and things the user wants to buy' },
-  { id: 'seasons', label: '季節・天気', en: 'seasons, weather, and seasonal events' },
+  { id: 'random', emoji: '🎲', label: 'おまかせ', en: 'anything casual you think is fun to talk about' },
+  { id: 'weekend', emoji: '🗓️', label: '週末の予定', en: 'weekend plans and what the user did last weekend' },
+  { id: 'food', emoji: '🍜', label: '食べ物', en: 'food, cooking, and favorite restaurants' },
+  { id: 'travel', emoji: '✈️', label: '旅行', en: 'travel experiences and places the user wants to visit' },
+  { id: 'hobby', emoji: '🎸', label: '趣味', en: 'hobbies and free time' },
+  { id: 'movies', emoji: '🎬', label: '映画・ドラマ', en: 'movies, TV shows, and music' },
+  { id: 'daily', emoji: '☀️', label: '今日の出来事', en: "the user's day today" },
+  { id: 'family', emoji: '👨‍👩‍👧', label: '家族・友達', en: 'family and friends' },
+  { id: 'shopping', emoji: '🛍️', label: '買い物', en: 'shopping and things the user wants to buy' },
+  { id: 'seasons', emoji: '🍁', label: '季節・天気', en: 'seasons, weather, and seasonal events' },
 ]
 
 export function freeTalkSystem(topicEn: string) {
@@ -90,17 +90,19 @@ const JUDGE_SCHEMA = {
   required: ['correct', 'corrected', 'feedback_ja'],
 }
 
-export async function judgeAnswer(s: Settings, ja: string, model: string, answer: string, grammar?: string) {
+export async function judgeAnswer(s: Settings, ja: string, model: string, answer: string, grammar?: string, wordScores?: string) {
   const system = `あなたは瞬間英作文の採点者です。日本語の文を学習者が英語で口頭で言いました。
 - 学習者の答えは音声認識の結果なので、大文字小文字・句読点・数字の書き方の違いは無視する。
-- 音声認識は似た音の別の単語に聞き違えることがある（例: "She plays" → "surprise"）。答えの一部が模範解答と音がよく似ていて、文全体として学習者が正しく言えた可能性が高いなら、その部分は認識ミスとみなして正解にしてよい。その場合 corrected は学習者が言おうとした正しい文にし、feedback_ja で「〜と聞き取られたので、はっきり発音しましょう」と発音に触れる。
+- 学習者の答えは聞き取られたとおりに厳しく判定する。模範解答と音が似ていても、違う単語が聞き取られていれば不正解にする（推測で補わない）。
+- 単語ごとの発音点数が付いている場合、40点未満の単語は正しく言えていない可能性が高い。答えの半分以上がそうなら不正解にする。
+- 聞き違いらしい単語（例: "She plays" が "surprise"）が原因で不正解なら、feedback_ja で「◯◯と聞き取られました。△△をはっきり発音しましょう」と発音に触れる。
 - 意味が日本語と合っていて文法が正しければ、模範解答と違う言い方でも correct=true（例: She found her ring. / She's found her ring.）。
 - 意味が違う、文法の誤りがある、途中で終わっている場合は correct=false。
 - corrected: 学習者の答えを、できるだけ少ない修正で正しい英文にしたもの。正解なら学習者の答えをそのまま（句読点を整える程度）。答えが空や無関係なら模範解答。
 - feedback_ja: 日本語で1〜2文。不正解ならどこをどう直すか（例: 過去の話なので find → found）。正解なら短い一言か、より自然な言い方があれば紹介。`
   const prompt = `日本語: ${ja}
 模範解答: ${model}${grammar ? `\n文法の主題: ${grammar}` : ''}
-学習者の答え: ${answer || '(無回答)'}`
+学習者の答え: ${answer || '(無回答)'}${wordScores ? `\n単語ごとの発音点数: ${wordScores}` : ''}`
   // 判定は速さ重視で会話用モデルを使う（混雑・時間切れのときは自動で別モデルに切り替わる）
   return generateJson<Judgement>(s, system, prompt, JUDGE_SCHEMA, s.chatModel, 15000)
 }

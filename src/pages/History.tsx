@@ -1,6 +1,6 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
-import { Header } from '../components/ui'
+import { TabPage } from '../components/ui'
 import { type Session, db } from '../lib/db'
 
 function Trend({ sessions }: { sessions: Session[] }) {
@@ -40,14 +40,15 @@ const MODE_LABEL = { freetalk: 'フリートーク', instant: '瞬間英作文',
 export default function History() {
   const sessions = useLiveQuery(() => db.sessions.orderBy('startedAt').reverse().toArray(), [])
   return (
-    <div className="page">
-      <Header title="履歴" />
+    <TabPage>
+      <h1 className="page-title">履歴</h1>
       {sessions && <Trend sessions={sessions} />}
-      {sessions && !sessions.length && <p className="muted center">まだ履歴がありません。</p>}
+      {sessions && !sessions.length && <div className="empty"><div className="empty-icon">📈</div><p>まだ履歴がありません。</p></div>}
       <div className="history">
         {sessions?.map((s) => (
           <Link key={s.id} className="hist" to={s.mode === 'freetalk' ? `/talk/${s.id}` : `/drill-result/${s.id}`}>
-            <div>
+            <div className={`hist-icon ${s.mode}`}>{s.mode === 'freetalk' ? '💬' : s.mode === 'instant' ? '⚡' : '🔁'}</div>
+            <div className="hist-body">
               <div className="hist-mode">
                 {MODE_LABEL[s.mode]}
                 {s.mode === 'instant' && ` Lv${s.level}`}
@@ -65,6 +66,6 @@ export default function History() {
           </Link>
         ))}
       </div>
-    </div>
+    </TabPage>
   )
 }
