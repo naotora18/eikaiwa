@@ -1,0 +1,155 @@
+# 6|助動詞（can / should / must）
+もう寝たほうがいいよ。|You should go to bed now.
+私は泳げます。|I can swim.
+窓を開けてもいいですか。|Can I open the window?
+あなたは医者に行くべきです。|You should see a doctor.
+私はもう行かなければなりません。|I have to go now.
+彼はギターが弾けません。|He can't play the guitar.
+ここで写真を撮ってはいけません。|You must not take pictures here.
+塩を取ってもらえますか。|Can you pass me the salt?
+明日は早く起きなければなりません。|I have to get up early tomorrow.
+傘を持っていったほうがいいよ。|You should take an umbrella.
+彼女は3か国語を話せます。|She can speak three languages.
+心配する必要はありません。|You don't have to worry.
+それは本当のはずがない。|That can't be true.
+彼は疲れているに違いない。|He must be tired.
+何か手伝えることはありますか。|Can I help you with anything?
+もっと野菜を食べたほうがいいですよ。|You should eat more vegetables.
+私は昨日、早く帰らなければなりませんでした。|I had to go home early yesterday.
+今日は雨が降るかもしれません。|It may rain today.
+もう少しゆっくり話してもらえますか。|Could you speak a little more slowly?
+私は昨夜眠れませんでした。|I couldn't sleep last night.
+ここに駐車してもいいですか。|May I park here?
+そんなに働きすぎないほうがいいよ。|You shouldn't work so hard.
+明日は会社に行かなくていいです。|I don't have to go to work tomorrow.
+彼はもう家に着いているかもしれない。|He might be home already.
+何を持っていけばいいですか。|What should I bring?
+子どもの頃は速く走れました。|I could run fast when I was a child.
+シートベルトを締めなければなりません。|You must wear a seat belt.
+駅までの道を教えてもらえますか。|Could you tell me the way to the station?
+今夜は外食しませんか。|Shall we eat out tonight?
+彼女は今忙しいはずです。|She should be busy now.
+# 7|比較
+この店はあの店より安い。|This store is cheaper than that one.
+彼は私より背が高い。|He is taller than me.
+今日は昨日より暑い。|Today is hotter than yesterday.
+これはこの店で一番おいしいケーキです。|This is the best cake in this shop.
+富士山は日本で一番高い山です。|Mt. Fuji is the highest mountain in Japan.
+私の姉は私と同じくらいの身長です。|My sister is as tall as me.
+電車のほうがバスより速いです。|The train is faster than the bus.
+この本はあの本より面白い。|This book is more interesting than that one.
+私は夏より冬のほうが好きです。|I like winter better than summer.
+彼女はクラスで一番速く走ります。|She runs the fastest in the class.
+今日はいつもより混んでいます。|It's more crowded than usual today.
+この問題は思ったほど難しくなかった。|This problem wasn't as difficult as I thought.
+もっと大きいサイズはありますか。|Do you have a bigger size?
+これは今までで一番いい映画です。|This is the best movie I've ever seen.
+私の部屋はあなたの部屋ほど広くありません。|My room isn't as big as yours.
+健康はお金より大切です。|Health is more important than money.
+彼は前よりずっと元気そうに見える。|He looks much better than before.
+できるだけ早く来てください。|Please come as soon as possible.
+東京は大阪より人が多い。|Tokyo has more people than Osaka.
+どちらの色のほうが好きですか。|Which color do you like better?
+これが一番安い方法です。|This is the cheapest way.
+私の英語は去年よりうまくなった。|My English is better than last year.
+彼女は家族の中で一番早く起きる。|She gets up the earliest in her family.
+このスマホは私のより軽い。|This smartphone is lighter than mine.
+今週は先週ほど忙しくない。|This week isn't as busy as last week.
+もう少し安いものはありますか。|Do you have anything a little cheaper?
+彼は私の2倍の量を食べる。|He eats twice as much as I do.
+一年で一番好きな季節はいつですか。|What's your favorite season of the year?
+彼女は私が思っていたよりずっと若かった。|She was much younger than I thought.
+歩いて行くほうが楽しい。|Walking is more fun.
+# 8|不定詞
+何か飲むものが欲しい。|I want something to drink.
+私は英語を勉強するために早く起きます。|I get up early to study English.
+私の夢は世界中を旅行することです。|My dream is to travel around the world.
+あなたに会えてうれしいです。|I'm glad to see you.
+今日はやることがたくさんあります。|I have a lot of things to do today.
+彼はパンを買うためにコンビニに行った。|He went to the convenience store to buy bread.
+私はピアノを習いたい。|I want to learn the piano.
+この漢字の読み方を知っていますか。|Do you know how to read this kanji?
+私は彼に手伝ってほしい。|I want him to help me.
+その知らせを聞いて驚きました。|I was surprised to hear the news.
+今日は何か読むものを持っていますか。|Do you have anything to read today?
+毎朝ジョギングすることにしました。|I decided to jog every morning.
+彼女は私に待つように言った。|She told me to wait.
+英語を話すのは難しい。|It's difficult to speak English.
+この辺りで座る場所はありますか。|Is there a place to sit around here?
+母は私に部屋を片付けるように頼んだ。|My mother asked me to clean my room.
+何を買えばいいかわかりません。|I don't know what to buy.
+彼は試験に合格するために一生懸命勉強した。|He studied hard to pass the exam.
+今日は料理をする時間がない。|I don't have time to cook today.
+傘を持っていくのを忘れた。|I forgot to bring my umbrella.
+私たちは駅で会う約束をした。|We promised to meet at the station.
+あなたと話せて楽しかったです。|It was nice to talk to you.
+彼はタバコをやめようとしている。|He's trying to quit smoking.
+どこに行けばいいか教えてください。|Please tell me where to go.
+新しい言語を学ぶのは楽しい。|It's fun to learn a new language.
+彼女は医者になるために一生懸命勉強している。|She's studying hard to become a doctor.
+私はもう一度そこに行きたい。|I want to go there again.
+このスープは熱すぎて飲めない。|This soup is too hot to drink.
+彼は親切にも駅まで送ってくれた。|He was kind enough to drive me to the station.
+何か食べるものを買ってきましょうか。|Shall I buy something to eat?
+# 9|動名詞
+料理するのは楽しい。|Cooking is fun.
+私は映画を見るのが好きです。|I like watching movies.
+彼は話すのをやめた。|He stopped talking.
+窓を開けてもかまいませんか。|Do you mind if I open the window?
+私は写真を撮るのが得意です。|I'm good at taking pictures.
+朝早く起きるのは難しい。|Getting up early is hard.
+彼女は歌うのが大好きです。|She loves singing.
+部屋の掃除は終わりましたか。|Have you finished cleaning your room?
+あなたに会えるのを楽しみにしています。|I'm looking forward to seeing you.
+私は毎晩寝る前に本を読みます。|I read a book before going to bed every night.
+彼はさよならも言わずに出て行った。|He left without saying goodbye.
+誘ってくれてありがとう。|Thank you for inviting me.
+私の趣味は古い映画を見ることです。|My hobby is watching old movies.
+雨が降り始めた。|It started raining.
+私は人前で話すのが苦手です。|I'm not good at speaking in public.
+ジムに通うのをやめました。|I quit going to the gym.
+コーヒーを飲みに行くのはどう？|How about going for coffee?
+彼女は早起きに慣れている。|She's used to getting up early.
+宿題をするのを忘れないでね。|Don't forget to do your homework.
+私はその店に行ったのを覚えています。|I remember going to that store.
+散歩に行きたい気分です。|I feel like going for a walk.
+お待たせしてすみません。|I'm sorry for keeping you waiting.
+彼は泳ぎに行くのが好きではない。|He doesn't like going swimming.
+英語を勉強することは大切です。|Studying English is important.
+そのレストランは行く価値がある。|That restaurant is worth going to.
+彼女はずっと笑い続けた。|She kept laughing.
+私はスマホを見ながら歩くのを避けている。|I avoid looking at my phone while walking.
+ドアに鍵をかけたかどうか思い出せない。|I can't remember locking the door.
+朝食を食べてから家を出ました。|I left home after eating breakfast.
+彼は料理することに興味がある。|He's interested in cooking.
+# 10|現在完了
+京都に行ったことがありますか。|Have you ever been to Kyoto?
+私はもう昼ごはんを食べました。|I've already had lunch.
+彼は3年間ここに住んでいます。|He has lived here for three years.
+私はまだその映画を見ていません。|I haven't seen the movie yet.
+彼女は財布をなくしてしまった。|She has lost her wallet.
+私たちは子どもの頃からの知り合いです。|We have known each other since we were children.
+私は寿司を食べたことがありません。|I've never eaten sushi.
+もう宿題は終わりましたか。|Have you finished your homework yet?
+彼はちょうど家に着いたところです。|He has just arrived home.
+私はこの本を3回読んだことがあります。|I have read this book three times.
+今朝からずっと雨が降っています。|It has been raining since this morning.
+私は先週からずっと忙しい。|I've been busy since last week.
+彼女はもう帰ってしまいました。|She has already gone home.
+あなたはどのくらい英語を勉強していますか。|How long have you been studying English?
+最近彼に会っていません。|I haven't seen him recently.
+私はこんなにきれいな景色を見たことがない。|I've never seen such a beautiful view.
+彼らは結婚して10年になります。|They have been married for ten years.
+私は2時間ずっとあなたを待っています。|I've been waiting for you for two hours.
+もう決めましたか。|Have you decided yet?
+私は鍵をなくしたので家に入れない。|I've lost my key, so I can't get into my house.
+今年は何回旅行に行きましたか。|How many times have you traveled this year?
+彼はまだ起きていません。|He hasn't gotten up yet.
+私はちょうど駅に着いたところです。|I've just arrived at the station.
+私は海外に住んだことがありません。|I've never lived abroad.
+彼女は髪を切りました。前と違って見えます。|She has cut her hair. She looks different.
+私は昨日からほとんど何も食べていません。|I've hardly eaten anything since yesterday.
+このアプリを使ったことがありますか。|Have you ever used this app?
+天気がよくなってきた。|The weather has gotten better.
+私は大学を卒業してからずっとこの町に住んでいる。|I've lived in this town since I graduated from college.
+そのニュースはもう聞きましたか。|Have you heard the news yet?

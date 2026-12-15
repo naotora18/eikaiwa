@@ -1,0 +1,155 @@
+# 1|現在形・be動詞
+私は猫が好きです。|I like cats.
+彼は先生です。|He is a teacher.
+私たちは東京に住んでいます。|We live in Tokyo.
+この部屋は暑いです。|This room is hot.
+彼女は毎朝コーヒーを飲みます。|She drinks coffee every morning.
+私の兄は背が高いです。|My brother is tall.
+彼らは私の友達です。|They are my friends.
+私は毎日歩いて駅に行きます。|I walk to the station every day.
+このかばんはとても重いです。|This bag is very heavy.
+父は料理が上手です。|My father is good at cooking.
+私はお腹が空いています。|I'm hungry.
+彼は週末にテニスをします。|He plays tennis on weekends.
+今日は月曜日です。|Today is Monday.
+私の母は早く起きます。|My mother gets up early.
+そのカフェは駅の近くにあります。|The cafe is near the station.
+私は少し疲れています。|I'm a little tired.
+彼女は3匹の犬を飼っています。|She has three dogs.
+私の車は古いです。|My car is old.
+姉は銀行で働いています。|My sister works at a bank.
+私は朝ごはんにパンを食べます。|I eat bread for breakfast.
+このラーメンはおいしいです。|This ramen is delicious.
+私たちは同じクラスです。|We are in the same class.
+彼は夜遅くに寝ます。|He goes to bed late at night.
+私の誕生日は5月です。|My birthday is in May.
+彼女はピアノを上手に弾きます。|She plays the piano well.
+私は甘いものが大好きです。|I love sweets.
+その店は10時に開きます。|The store opens at ten.
+私の祖母は90歳です。|My grandmother is ninety years old.
+私は日曜日に洗濯をします。|I do the laundry on Sundays.
+外はとても寒いです。|It's very cold outside.
+# 2|過去形
+彼女は彼女の指輪を見つけました。|She found her ring.
+私は昨日映画を見ました。|I watched a movie yesterday.
+彼は先週京都に行きました。|He went to Kyoto last week.
+私たちは駅で会いました。|We met at the station.
+昨日の夜はよく眠れました。|I slept well last night.
+彼女は新しい靴を買いました。|She bought new shoes.
+私は今朝7時に起きました。|I got up at seven this morning.
+彼は財布をなくしました。|He lost his wallet.
+私たちは昨日カレーを作りました。|We made curry yesterday.
+その映画はとても面白かったです。|The movie was very interesting.
+私は先月引っ越しました。|I moved last month.
+彼女は私に手紙を書きました。|She wrote me a letter.
+昨日は雨でした。|It was rainy yesterday.
+私は電車で傘を忘れました。|I left my umbrella on the train.
+彼らは公園でサッカーをしました。|They played soccer in the park.
+私は昨日、母に電話しました。|I called my mother yesterday.
+そのテストは簡単でした。|The test was easy.
+彼は駅まで走りました。|He ran to the station.
+私は先週末、部屋を掃除しました。|I cleaned my room last weekend.
+彼女はパーティーで歌いました。|She sang at the party.
+私たちはその試合に勝ちました。|We won the game.
+私は子どもの頃、犬を飼っていました。|I had a dog when I was a child.
+彼は遅れて来ました。|He came late.
+私はお昼にうどんを食べました。|I ate udon for lunch.
+彼女は私の名前を覚えていました。|She remembered my name.
+私は駅で友達を見かけました。|I saw my friend at the station.
+昨日はとても忙しかったです。|I was very busy yesterday.
+彼はドアを閉めました。|He closed the door.
+私たちは海で泳ぎました。|We swam in the sea.
+私はその本を2時間で読みました。|I read the book in two hours.
+# 3|否定文・疑問文
+昨日は雨が降りませんでした。|It didn't rain yesterday.
+私は肉を食べません。|I don't eat meat.
+あなたは犬が好きですか。|Do you like dogs?
+彼は今日来ませんでした。|He didn't come today.
+彼女は学生ですか。|Is she a student?
+私はお酒を飲みません。|I don't drink alcohol.
+昨日の夜、何を食べましたか。|What did you eat last night?
+彼は車を持っていません。|He doesn't have a car.
+あなたはどこに住んでいますか。|Where do you live?
+私はその映画を見ませんでした。|I didn't watch the movie.
+その店は日曜日に開いていますか。|Is the store open on Sundays?
+彼女は朝ごはんを食べませんでした。|She didn't eat breakfast.
+あなたは何時に寝ましたか。|What time did you go to bed?
+今日は寒くありません。|It isn't cold today.
+彼はテニスをしますか。|Does he play tennis?
+私は彼の名前を知りません。|I don't know his name.
+あなたは昨日どこに行きましたか。|Where did you go yesterday?
+私たちは疲れていません。|We aren't tired.
+あなたはなぜ遅れたのですか。|Why were you late?
+彼女はコーヒーが好きではありません。|She doesn't like coffee.
+週末は何をしましたか。|What did you do on the weekend?
+そのレストランは高くありませんでした。|The restaurant wasn't expensive.
+あなたは兄弟がいますか。|Do you have any brothers or sisters?
+私は昨日、家を出ませんでした。|I didn't leave the house yesterday.
+誰がこのケーキを作ったのですか。|Who made this cake?
+彼は英語を話しません。|He doesn't speak English.
+その電車は混んでいましたか。|Was the train crowded?
+あなたはどのくらいここに住んでいますか。|How long have you lived here?
+私は朝が得意ではありません。|I'm not a morning person.
+あなたの好きな食べ物は何ですか。|What's your favorite food?
+# 4|未来（will / be going to）
+明日、友達に会うつもりです。|I'm going to meet my friend tomorrow.
+明日は雨が降るでしょう。|It will rain tomorrow.
+私が手伝いますよ。|I'll help you.
+来週、大阪に行く予定です。|I'm going to go to Osaka next week.
+今夜は早く寝るつもりです。|I'm going to go to bed early tonight.
+彼女はきっと喜ぶでしょう。|She will be happy.
+後で電話します。|I'll call you later.
+週末は何をする予定ですか。|What are you going to do this weekend?
+私は来年、車を買うつもりです。|I'm going to buy a car next year.
+すぐに戻ります。|I'll be right back.
+彼は明日来ないでしょう。|He won't come tomorrow.
+今日は家でゆっくりするつもりです。|I'm going to relax at home today.
+窓を開けましょうか。|Shall I open the window?
+この夏、海に行くつもりです。|I'm going to go to the beach this summer.
+私はコーヒーにします。|I'll have coffee.
+明日は晴れるでしょうか。|Will it be sunny tomorrow?
+彼女は来月30歳になります。|She will be thirty next month.
+今晩はパスタを作るつもりです。|I'm going to make pasta tonight.
+私は二度と遅刻しません。|I won't be late again.
+空が暗い。雨が降りそうだ。|The sky is dark. It's going to rain.
+駅まで車で送りますよ。|I'll drive you to the station.
+私たちは来週、引っ越す予定です。|We're going to move next week.
+そのパーティーには行かないつもりです。|I'm not going to go to the party.
+いつ日本に戻ってきますか。|When will you come back to Japan?
+明日の朝、メールを送ります。|I'll send you an email tomorrow morning.
+今年はもっと運動するつもりです。|I'm going to exercise more this year.
+心配しないで。大丈夫だよ。|Don't worry. It'll be fine.
+彼は来年留学する予定です。|He's going to study abroad next year.
+誰がその会議に出席しますか。|Who will attend the meeting?
+私はこの本を今日中に読み終えるつもりです。|I'm going to finish this book today.
+# 5|進行形
+今、夕食を作っています。|I'm making dinner now.
+彼は今シャワーを浴びています。|He's taking a shower now.
+外は雨が降っています。|It's raining outside.
+何をしているのですか。|What are you doing?
+子どもたちは公園で遊んでいます。|The children are playing in the park.
+私は今、本を読んでいます。|I'm reading a book now.
+彼女は電話で話しています。|She's talking on the phone.
+電話が鳴ったとき、私は寝ていました。|I was sleeping when the phone rang.
+昨日の8時ごろ、私はテレビを見ていました。|I was watching TV at about eight last night.
+私は最近、英語を勉強しています。|I'm studying English these days.
+彼らは何を話しているのですか。|What are they talking about?
+彼は駅で私を待っています。|He's waiting for me at the station.
+私たちはその時、昼ごはんを食べていました。|We were having lunch at that time.
+雪が降り始めています。|It's starting to snow.
+赤ちゃんが泣いています。|The baby is crying.
+彼女はキッチンで皿を洗っています。|She's washing the dishes in the kitchen.
+私は明日、友達と夕食を食べる予定です。|I'm having dinner with my friend tomorrow.
+あなたが電話したとき、私は運転していました。|I was driving when you called.
+誰がピアノを弾いているのですか。|Who's playing the piano?
+父は庭で花に水をあげています。|My father is watering the flowers in the garden.
+私は今、新しい仕事を探しています。|I'm looking for a new job now.
+彼女はいつも文句を言っています。|She's always complaining.
+私たちは今、駅に向かっています。|We're heading to the station now.
+物価が上がってきています。|Prices are going up.
+昨日の午後は何をしていましたか。|What were you doing yesterday afternoon?
+彼は今、髪を切ってもらっています。|He's getting a haircut now.
+猫がソファの上で寝ています。|The cat is sleeping on the sofa.
+私はその時、シャワーを浴びていました。|I was taking a shower then.
+彼らは来週、結婚します。|They're getting married next week.
+私の英語は少しずつ上達しています。|My English is getting better little by little.

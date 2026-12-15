@@ -1,0 +1,155 @@
+# 16|過去完了・完了進行形
+着いたときには映画は始まっていた。|When I arrived, the movie had already started.
+駅に着いたときには電車は出てしまっていた。|When I got to the station, the train had already left.
+彼女はその前に一度も海外に行ったことがなかった。|She had never been abroad before that.
+私は1時間ずっと待っていた。|I had been waiting for an hour.
+私はずっと英語を勉強しています。|I've been studying English for a long time.
+家に帰ると、誰かが窓を割っていた。|When I got home, someone had broken the window.
+彼は朝からずっとテレビゲームをしている。|He's been playing video games since this morning.
+私は彼女に会う前に、彼女の写真を見たことがあった。|I had seen her picture before I met her.
+その店は私が行ったときにはもう閉まっていた。|The store had already closed when I went there.
+彼らは3時間ずっと話し続けている。|They've been talking for three hours.
+私は財布を家に忘れてきたことに気づいた。|I realized I had left my wallet at home.
+あなたは何時間ずっと勉強しているの？|How long have you been studying?
+私たちが着く前に、彼はもう食べ終わっていた。|He had already finished eating before we arrived.
+最近よく眠れていない。|I haven't been sleeping well lately.
+彼女は泣いていたように見えた。|She looked like she had been crying.
+私はその日まで寿司を食べたことがなかった。|I had never eaten sushi until that day.
+彼は10年間その会社で働いていた。|He had worked for the company for ten years.
+朝からずっと雨が降り続いている。|It's been raining since morning.
+私が電話したとき、彼女はもう寝てしまっていた。|She had already gone to bed when I called.
+私は昨日買った本をなくしてしまった。|I lost the book I had bought the day before.
+私はこの日をずっと楽しみにしていました。|I've been looking forward to this day.
+彼は医者になる前、教師をしていた。|He had been a teacher before he became a doctor.
+最近何をしていたの？|What have you been up to lately?
+私たちは会う前に何度もメールをやりとりしていた。|We had exchanged emails many times before we met.
+パーティーが始まるまでに料理は全部できていた。|All the food had been prepared by the time the party started.
+彼女は2時間ずっとピアノを練習している。|She's been practicing the piano for two hours.
+私は彼が引っ越したことを知らなかった。|I didn't know that he had moved.
+彼は走ってきたので息が切れていた。|He was out of breath because he had been running.
+空港に着いて初めてパスポートを忘れたことに気づいた。|I didn't realize I had forgotten my passport until I got to the airport.
+私は一日中ずっとこの問題について考えている。|I've been thinking about this problem all day.
+# 17|分詞・後置修飾
+窓のそばに座っている女の子は妹です。|The girl sitting by the window is my sister.
+これは日本で作られた車です。|This is a car made in Japan.
+ベンチで寝ている男性を見て。|Look at the man sleeping on the bench.
+私は壊れた時計を直した。|I fixed the broken watch.
+英語で書かれた手紙を受け取った。|I received a letter written in English.
+公園で走っている犬はうちの犬です。|The dog running in the park is mine.
+私は中古の車を買った。|I bought a used car.
+ステージで歌っている人は誰ですか。|Who is the person singing on the stage?
+これは多くの人に愛されている歌です。|This is a song loved by many people.
+彼は驚いた顔で私を見た。|He looked at me with a surprised face.
+冷凍のピザを温めた。|I heated up a frozen pizza.
+ドアの前に立っている男性を知っていますか。|Do you know the man standing in front of the door?
+フランス語で話されている映画を見た。|I watched a movie spoken in French.
+私は割れたガラスに気をつけた。|I was careful of the broken glass.
+道を渡っている子どもたちに注意して。|Watch out for the children crossing the street.
+これは祖母から送られてきたりんごです。|These are apples sent from my grandmother.
+私は沸騰しているお湯にパスタを入れた。|I put the pasta into the boiling water.
+カウンターで働いている女性が手伝ってくれた。|The woman working at the counter helped me.
+彼は疲れた様子で帰ってきた。|He came home looking tired.
+私は昨日盗まれた自転車を見つけた。|I found the bike that was stolen yesterday.
+音楽を聴きながら勉強した。|I studied while listening to music.
+彼女は笑いながら部屋に入ってきた。|She came into the room laughing.
+英語を話している学生たちのグループがいた。|There was a group of students speaking English.
+私は焼きたてのパンが大好きです。|I love freshly baked bread.
+母が作った料理はいつもおいしい。|The food made by my mother is always delicious.
+電話で話している男性は私の上司です。|The man talking on the phone is my boss.
+散歩していると、昔の友達に会った。|While I was taking a walk, I ran into an old friend.
+落ち葉で覆われた道を歩いた。|I walked along a road covered with fallen leaves.
+私は興奮して眠れなかった。|I was so excited that I couldn't sleep.
+彼はソファに座ってテレビを見ていた。|He was sitting on the sofa watching TV.
+# 18|仮定法過去完了
+もっと早く出ていれば電車に間に合ったのに。|If I had left earlier, I would have caught the train.
+もし知っていたら、あなたに言ったのに。|If I had known, I would have told you.
+もっと勉強していれば、試験に受かったのに。|If I had studied harder, I would have passed the exam.
+あのとき彼女に会っていなかったら、今の私はいない。|If I hadn't met her then, I wouldn't be who I am now.
+傘を持ってくればよかった。|I wish I had brought an umbrella.
+もし昨日雨が降っていなかったら、ピクニックに行けたのに。|If it hadn't rained yesterday, we could have gone on a picnic.
+あんなことを言わなければよかった。|I wish I hadn't said that.
+もしあなたが手伝ってくれなかったら、終わらなかっただろう。|If you hadn't helped me, I wouldn't have finished.
+もっと早く寝ていれば、寝坊しなかったのに。|If I had gone to bed earlier, I wouldn't have overslept.
+彼のアドバイスを聞いておけばよかった。|I should have listened to his advice.
+もし道に迷わなかったら、時間通りに着いていたのに。|If I hadn't gotten lost, I would have arrived on time.
+子どもの頃にピアノを習っておけばよかった。|I wish I had learned the piano when I was a child.
+もし彼が来ると知っていたら、もっと料理を作ったのに。|If I had known he was coming, I would have made more food.
+そんなに食べなければよかった。|I shouldn't have eaten so much.
+もしあの電車に乗っていたら、事故にあっていたかもしれない。|If I had taken that train, I might have been in the accident.
+写真を撮っておけばよかった。|I wish I had taken a picture.
+もし地図を持っていたら、迷わなかっただろう。|If I had had a map, I wouldn't have gotten lost.
+もっと早く病院に行くべきだった。|I should have gone to the hospital earlier.
+もしあのとき彼女に話しかけていたら、どうなっていただろう。|What would have happened if I had talked to her then?
+もしチケットを予約していたら、そのコンサートに行けたのに。|If I had booked a ticket, I could have gone to the concert.
+あの家を買っておけばよかった。|I wish I had bought that house.
+もし目覚ましが鳴っていたら、遅刻しなかったのに。|If my alarm had gone off, I wouldn't have been late.
+もっと注意していれば、財布をなくさなかったのに。|If I had been more careful, I wouldn't have lost my wallet.
+もう少し待っていればよかった。|I should have waited a little longer.
+もしあなたがいなかったら、私はあきらめていただろう。|Without you, I would have given up.
+彼にもっと優しくしておけばよかった。|I wish I had been nicer to him.
+もし昨日電話をくれていたら、迎えに行ったのに。|If you had called me yesterday, I would have picked you up.
+もっと早く始めていれば、今頃終わっていたのに。|If I had started earlier, I would be done by now.
+コートを着てくればよかった。|I should have worn a coat.
+もしそのニュースを見ていなかったら、何も知らなかっただろう。|If I hadn't seen the news, I wouldn't have known anything.
+# 19|句動詞・口語表現
+その計画、やめることにしたよ。|I decided to give up on that plan.
+後で折り返し電話するね。|I'll call you back later.
+この書類に記入してください。|Please fill out this form.
+彼とはうまくやっています。|I get along well with him.
+最近、甘いものを控えています。|I've been cutting down on sweets lately.
+ちょっと様子を見てみよう。|Let's wait and see.
+会議は来週に延期された。|The meeting was put off until next week.
+子どもの頃、祖母に育てられた。|I was brought up by my grandmother.
+その言葉の意味を調べた。|I looked up the meaning of the word.
+寝坊しちゃった。|I overslept.
+駅で昔の友達にばったり会った。|I ran into an old friend at the station.
+試着してもいいですか。|Can I try it on?
+ちょっと寄っていかない？|Do you want to stop by?
+タバコをやめたほうがいいよ。|You should quit smoking.
+彼女の話にはついていけなかった。|I couldn't keep up with her story.
+明日、迎えに行くよ。|I'll pick you up tomorrow.
+もう我慢できない。|I can't put up with it anymore.
+その件は私に任せて。|Leave it to me.
+ついに夢がかなった。|My dream finally came true.
+気にしないで。|Never mind.
+あの映画、すごくよかったよ。見る価値あり。|That movie was great. It's worth watching.
+電気を消してもらえる？|Can you turn off the light?
+雨のせいで試合が中止になった。|The game was called off because of the rain.
+彼はいつも約束をすっぽかす。|He always stands me up.
+ちょっと待って、今思い出すから。|Hold on, let me think.
+その案、いいね。乗った！|That sounds great. I'm in!
+最近どう？|How's it going?
+仕事が山積みで手が回らない。|I'm swamped with work.
+彼の冗談で場が和んだ。|His joke broke the ice.
+今日はこの辺で終わりにしよう。|Let's call it a day.
+# 20|複数の文法を組み合わせた長い文
+先週買った本を読み終えたら、あなたに貸してあげるね。|When I finish reading the book I bought last week, I'll lend it to you.
+もし明日晴れたら、ずっと行きたかったカフェに行こうと思っています。|If it's sunny tomorrow, I'm thinking of going to the cafe I've always wanted to visit.
+駅で会った女性は、私が10年前に働いていた店の店長だった。|The woman I met at the station was the manager of the store where I worked ten years ago.
+もっと早く英語を勉強し始めていれば、今ごろもっと話せるようになっていたのに。|If I had started studying English earlier, I would be able to speak it better by now.
+彼がなぜ急に会社を辞めたのか、誰も知らないみたいです。|It seems that nobody knows why he suddenly quit his job.
+母に頼まれていた牛乳を買うのを、すっかり忘れていた。|I completely forgot to buy the milk my mother had asked me to get.
+昨日見た映画は、思っていたよりずっと面白くて、もう一度見たくなった。|The movie I saw yesterday was much more interesting than I expected, and it made me want to see it again.
+週末は家でゆっくりするつもりだったけど、友達に誘われて買い物に行った。|I was going to relax at home on the weekend, but my friend invited me to go shopping.
+そのレストランは予約しないと入れないほど人気があるらしい。|I heard that restaurant is so popular that you can't get in without a reservation.
+もし時間があったら、駅の近くに新しくできたパン屋に寄ってみて。|If you have time, try stopping by the new bakery near the station.
+子どもの頃によく遊んだ公園が、駐車場になっていて驚いた。|I was surprised that the park where I often played as a child had become a parking lot.
+雨が降り出す前に帰ったほうがいいと言われたので、早めに店を出た。|I was told I should go home before it started raining, so I left the store early.
+彼女が作ってくれたケーキがおいしすぎて、レシピを教えてもらった。|The cake she made for me was so good that I asked her for the recipe.
+私が初めて日本に来た外国人の友達を案内した場所は、浅草でした。|The first place I showed my foreign friend who came to Japan was Asakusa.
+この3年間ずっと使っているスマホが、最近よく固まるようになった。|The phone I've been using for the past three years has been freezing a lot lately.
+道に迷っていたおばあさんを、駅まで連れて行ってあげた。|I took an old woman who was lost to the station.
+何を食べるか決められなかったので、店員さんにおすすめを聞いた。|I couldn't decide what to eat, so I asked the staff for a recommendation.
+もしあのとき勇気を出して話しかけていなかったら、彼とは友達になれなかっただろう。|If I hadn't found the courage to talk to him then, we wouldn't have become friends.
+旅行中に撮った写真を見ると、楽しかったことを思い出す。|Looking at the pictures I took during the trip reminds me of the fun times.
+彼は疲れていたにもかかわらず、引っ越しを手伝いに来てくれた。|Even though he was tired, he came to help me move.
+来月引っ越す予定なので、使わなくなった家具を売ろうと思っている。|Since I'm moving next month, I'm thinking of selling the furniture I don't use anymore.
+電車が遅れていたせいで、楽しみにしていたコンサートの最初を見逃した。|Because the train was delayed, I missed the beginning of the concert I had been looking forward to.
+最近始めたヨガのおかげで、前よりよく眠れるようになった。|Thanks to the yoga I started recently, I can sleep better than before.
+今朝、家を出たときに鍵をかけたかどうか思い出せなくて不安だ。|I'm worried because I can't remember whether I locked the door when I left this morning.
+英語が話せたら、海外旅行がもっと楽しくなると思う。|I think traveling abroad would be more fun if I could speak English.
+友達が勧めてくれたドラマを見始めたら、止まらなくなって朝まで見てしまった。|Once I started watching the drama my friend recommended, I couldn't stop and watched it until morning.
+もう少し安ければ、ずっと欲しかったあのカメラを買うのに。|If it were a little cheaper, I would buy the camera I've always wanted.
+父が若い頃に住んでいた町を、一緒に訪れることになった。|My father and I are going to visit the town where he lived when he was young.
+大事な話があると言われて、何を言われるのか一日中気になっていた。|I was told there was something important to talk about, and I wondered all day what it would be.
+来年までに、英語で日常会話ができるようになっていたい。|I want to be able to have everyday conversations in English by next year.

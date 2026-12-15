@@ -1,0 +1,3122 @@
+[
+ {
+  "level": 1,
+  "grammar": "現在形・be動詞",
+  "questions": [
+   {
+    "id": "1-1",
+    "ja": "私は猫が好きです。",
+    "en": "I like cats."
+   },
+   {
+    "id": "1-2",
+    "ja": "彼は先生です。",
+    "en": "He is a teacher."
+   },
+   {
+    "id": "1-3",
+    "ja": "私たちは東京に住んでいます。",
+    "en": "We live in Tokyo."
+   },
+   {
+    "id": "1-4",
+    "ja": "この部屋は暑いです。",
+    "en": "This room is hot."
+   },
+   {
+    "id": "1-5",
+    "ja": "彼女は毎朝コーヒーを飲みます。",
+    "en": "She drinks coffee every morning."
+   },
+   {
+    "id": "1-6",
+    "ja": "私の兄は背が高いです。",
+    "en": "My brother is tall."
+   },
+   {
+    "id": "1-7",
+    "ja": "彼らは私の友達です。",
+    "en": "They are my friends."
+   },
+   {
+    "id": "1-8",
+    "ja": "私は毎日歩いて駅に行きます。",
+    "en": "I walk to the station every day."
+   },
+   {
+    "id": "1-9",
+    "ja": "このかばんはとても重いです。",
+    "en": "This bag is very heavy."
+   },
+   {
+    "id": "1-10",
+    "ja": "父は料理が上手です。",
+    "en": "My father is good at cooking."
+   },
+   {
+    "id": "1-11",
+    "ja": "私はお腹が空いています。",
+    "en": "I'm hungry."
+   },
+   {
+    "id": "1-12",
+    "ja": "彼は週末にテニスをします。",
+    "en": "He plays tennis on weekends."
+   },
+   {
+    "id": "1-13",
+    "ja": "今日は月曜日です。",
+    "en": "Today is Monday."
+   },
+   {
+    "id": "1-14",
+    "ja": "私の母は早く起きます。",
+    "en": "My mother gets up early."
+   },
+   {
+    "id": "1-15",
+    "ja": "そのカフェは駅の近くにあります。",
+    "en": "The cafe is near the station."
+   },
+   {
+    "id": "1-16",
+    "ja": "私は少し疲れています。",
+    "en": "I'm a little tired."
+   },
+   {
+    "id": "1-17",
+    "ja": "彼女は3匹の犬を飼っています。",
+    "en": "She has three dogs."
+   },
+   {
+    "id": "1-18",
+    "ja": "私の車は古いです。",
+    "en": "My car is old."
+   },
+   {
+    "id": "1-19",
+    "ja": "姉は銀行で働いています。",
+    "en": "My sister works at a bank."
+   },
+   {
+    "id": "1-20",
+    "ja": "私は朝ごはんにパンを食べます。",
+    "en": "I eat bread for breakfast."
+   },
+   {
+    "id": "1-21",
+    "ja": "このラーメンはおいしいです。",
+    "en": "This ramen is delicious."
+   },
+   {
+    "id": "1-22",
+    "ja": "私たちは同じクラスです。",
+    "en": "We are in the same class."
+   },
+   {
+    "id": "1-23",
+    "ja": "彼は夜遅くに寝ます。",
+    "en": "He goes to bed late at night."
+   },
+   {
+    "id": "1-24",
+    "ja": "私の誕生日は5月です。",
+    "en": "My birthday is in May."
+   },
+   {
+    "id": "1-25",
+    "ja": "彼女はピアノを上手に弾きます。",
+    "en": "She plays the piano well."
+   },
+   {
+    "id": "1-26",
+    "ja": "私は甘いものが大好きです。",
+    "en": "I love sweets."
+   },
+   {
+    "id": "1-27",
+    "ja": "その店は10時に開きます。",
+    "en": "The store opens at ten."
+   },
+   {
+    "id": "1-28",
+    "ja": "私の祖母は90歳です。",
+    "en": "My grandmother is ninety years old."
+   },
+   {
+    "id": "1-29",
+    "ja": "私は日曜日に洗濯をします。",
+    "en": "I do the laundry on Sundays."
+   },
+   {
+    "id": "1-30",
+    "ja": "外はとても寒いです。",
+    "en": "It's very cold outside."
+   }
+  ]
+ },
+ {
+  "level": 2,
+  "grammar": "過去形",
+  "questions": [
+   {
+    "id": "2-1",
+    "ja": "彼女は彼女の指輪を見つけました。",
+    "en": "She found her ring."
+   },
+   {
+    "id": "2-2",
+    "ja": "私は昨日映画を見ました。",
+    "en": "I watched a movie yesterday."
+   },
+   {
+    "id": "2-3",
+    "ja": "彼は先週京都に行きました。",
+    "en": "He went to Kyoto last week."
+   },
+   {
+    "id": "2-4",
+    "ja": "私たちは駅で会いました。",
+    "en": "We met at the station."
+   },
+   {
+    "id": "2-5",
+    "ja": "昨日の夜はよく眠れました。",
+    "en": "I slept well last night."
+   },
+   {
+    "id": "2-6",
+    "ja": "彼女は新しい靴を買いました。",
+    "en": "She bought new shoes."
+   },
+   {
+    "id": "2-7",
+    "ja": "私は今朝7時に起きました。",
+    "en": "I got up at seven this morning."
+   },
+   {
+    "id": "2-8",
+    "ja": "彼は財布をなくしました。",
+    "en": "He lost his wallet."
+   },
+   {
+    "id": "2-9",
+    "ja": "私たちは昨日カレーを作りました。",
+    "en": "We made curry yesterday."
+   },
+   {
+    "id": "2-10",
+    "ja": "その映画はとても面白かったです。",
+    "en": "The movie was very interesting."
+   },
+   {
+    "id": "2-11",
+    "ja": "私は先月引っ越しました。",
+    "en": "I moved last month."
+   },
+   {
+    "id": "2-12",
+    "ja": "彼女は私に手紙を書きました。",
+    "en": "She wrote me a letter."
+   },
+   {
+    "id": "2-13",
+    "ja": "昨日は雨でした。",
+    "en": "It was rainy yesterday."
+   },
+   {
+    "id": "2-14",
+    "ja": "私は電車で傘を忘れました。",
+    "en": "I left my umbrella on the train."
+   },
+   {
+    "id": "2-15",
+    "ja": "彼らは公園でサッカーをしました。",
+    "en": "They played soccer in the park."
+   },
+   {
+    "id": "2-16",
+    "ja": "私は昨日、母に電話しました。",
+    "en": "I called my mother yesterday."
+   },
+   {
+    "id": "2-17",
+    "ja": "そのテストは簡単でした。",
+    "en": "The test was easy."
+   },
+   {
+    "id": "2-18",
+    "ja": "彼は駅まで走りました。",
+    "en": "He ran to the station."
+   },
+   {
+    "id": "2-19",
+    "ja": "私は先週末、部屋を掃除しました。",
+    "en": "I cleaned my room last weekend."
+   },
+   {
+    "id": "2-20",
+    "ja": "彼女はパーティーで歌いました。",
+    "en": "She sang at the party."
+   },
+   {
+    "id": "2-21",
+    "ja": "私たちはその試合に勝ちました。",
+    "en": "We won the game."
+   },
+   {
+    "id": "2-22",
+    "ja": "私は子どもの頃、犬を飼っていました。",
+    "en": "I had a dog when I was a child."
+   },
+   {
+    "id": "2-23",
+    "ja": "彼は遅れて来ました。",
+    "en": "He came late."
+   },
+   {
+    "id": "2-24",
+    "ja": "私はお昼にうどんを食べました。",
+    "en": "I ate udon for lunch."
+   },
+   {
+    "id": "2-25",
+    "ja": "彼女は私の名前を覚えていました。",
+    "en": "She remembered my name."
+   },
+   {
+    "id": "2-26",
+    "ja": "私は駅で友達を見かけました。",
+    "en": "I saw my friend at the station."
+   },
+   {
+    "id": "2-27",
+    "ja": "昨日はとても忙しかったです。",
+    "en": "I was very busy yesterday."
+   },
+   {
+    "id": "2-28",
+    "ja": "彼はドアを閉めました。",
+    "en": "He closed the door."
+   },
+   {
+    "id": "2-29",
+    "ja": "私たちは海で泳ぎました。",
+    "en": "We swam in the sea."
+   },
+   {
+    "id": "2-30",
+    "ja": "私はその本を2時間で読みました。",
+    "en": "I read the book in two hours."
+   }
+  ]
+ },
+ {
+  "level": 3,
+  "grammar": "否定文・疑問文",
+  "questions": [
+   {
+    "id": "3-1",
+    "ja": "昨日は雨が降りませんでした。",
+    "en": "It didn't rain yesterday."
+   },
+   {
+    "id": "3-2",
+    "ja": "私は肉を食べません。",
+    "en": "I don't eat meat."
+   },
+   {
+    "id": "3-3",
+    "ja": "あなたは犬が好きですか。",
+    "en": "Do you like dogs?"
+   },
+   {
+    "id": "3-4",
+    "ja": "彼は今日来ませんでした。",
+    "en": "He didn't come today."
+   },
+   {
+    "id": "3-5",
+    "ja": "彼女は学生ですか。",
+    "en": "Is she a student?"
+   },
+   {
+    "id": "3-6",
+    "ja": "私はお酒を飲みません。",
+    "en": "I don't drink alcohol."
+   },
+   {
+    "id": "3-7",
+    "ja": "昨日の夜、何を食べましたか。",
+    "en": "What did you eat last night?"
+   },
+   {
+    "id": "3-8",
+    "ja": "彼は車を持っていません。",
+    "en": "He doesn't have a car."
+   },
+   {
+    "id": "3-9",
+    "ja": "あなたはどこに住んでいますか。",
+    "en": "Where do you live?"
+   },
+   {
+    "id": "3-10",
+    "ja": "私はその映画を見ませんでした。",
+    "en": "I didn't watch the movie."
+   },
+   {
+    "id": "3-11",
+    "ja": "その店は日曜日に開いていますか。",
+    "en": "Is the store open on Sundays?"
+   },
+   {
+    "id": "3-12",
+    "ja": "彼女は朝ごはんを食べませんでした。",
+    "en": "She didn't eat breakfast."
+   },
+   {
+    "id": "3-13",
+    "ja": "あなたは何時に寝ましたか。",
+    "en": "What time did you go to bed?"
+   },
+   {
+    "id": "3-14",
+    "ja": "今日は寒くありません。",
+    "en": "It isn't cold today."
+   },
+   {
+    "id": "3-15",
+    "ja": "彼はテニスをしますか。",
+    "en": "Does he play tennis?"
+   },
+   {
+    "id": "3-16",
+    "ja": "私は彼の名前を知りません。",
+    "en": "I don't know his name."
+   },
+   {
+    "id": "3-17",
+    "ja": "あなたは昨日どこに行きましたか。",
+    "en": "Where did you go yesterday?"
+   },
+   {
+    "id": "3-18",
+    "ja": "私たちは疲れていません。",
+    "en": "We aren't tired."
+   },
+   {
+    "id": "3-19",
+    "ja": "あなたはなぜ遅れたのですか。",
+    "en": "Why were you late?"
+   },
+   {
+    "id": "3-20",
+    "ja": "彼女はコーヒーが好きではありません。",
+    "en": "She doesn't like coffee."
+   },
+   {
+    "id": "3-21",
+    "ja": "週末は何をしましたか。",
+    "en": "What did you do on the weekend?"
+   },
+   {
+    "id": "3-22",
+    "ja": "そのレストランは高くありませんでした。",
+    "en": "The restaurant wasn't expensive."
+   },
+   {
+    "id": "3-23",
+    "ja": "あなたは兄弟がいますか。",
+    "en": "Do you have any brothers or sisters?"
+   },
+   {
+    "id": "3-24",
+    "ja": "私は昨日、家を出ませんでした。",
+    "en": "I didn't leave the house yesterday."
+   },
+   {
+    "id": "3-25",
+    "ja": "誰がこのケーキを作ったのですか。",
+    "en": "Who made this cake?"
+   },
+   {
+    "id": "3-26",
+    "ja": "彼は英語を話しません。",
+    "en": "He doesn't speak English."
+   },
+   {
+    "id": "3-27",
+    "ja": "その電車は混んでいましたか。",
+    "en": "Was the train crowded?"
+   },
+   {
+    "id": "3-28",
+    "ja": "あなたはどのくらいここに住んでいますか。",
+    "en": "How long have you lived here?"
+   },
+   {
+    "id": "3-29",
+    "ja": "私は朝が得意ではありません。",
+    "en": "I'm not a morning person."
+   },
+   {
+    "id": "3-30",
+    "ja": "あなたの好きな食べ物は何ですか。",
+    "en": "What's your favorite food?"
+   }
+  ]
+ },
+ {
+  "level": 4,
+  "grammar": "未来（will / be going to）",
+  "questions": [
+   {
+    "id": "4-1",
+    "ja": "明日、友達に会うつもりです。",
+    "en": "I'm going to meet my friend tomorrow."
+   },
+   {
+    "id": "4-2",
+    "ja": "明日は雨が降るでしょう。",
+    "en": "It will rain tomorrow."
+   },
+   {
+    "id": "4-3",
+    "ja": "私が手伝いますよ。",
+    "en": "I'll help you."
+   },
+   {
+    "id": "4-4",
+    "ja": "来週、大阪に行く予定です。",
+    "en": "I'm going to go to Osaka next week."
+   },
+   {
+    "id": "4-5",
+    "ja": "今夜は早く寝るつもりです。",
+    "en": "I'm going to go to bed early tonight."
+   },
+   {
+    "id": "4-6",
+    "ja": "彼女はきっと喜ぶでしょう。",
+    "en": "She will be happy."
+   },
+   {
+    "id": "4-7",
+    "ja": "後で電話します。",
+    "en": "I'll call you later."
+   },
+   {
+    "id": "4-8",
+    "ja": "週末は何をする予定ですか。",
+    "en": "What are you going to do this weekend?"
+   },
+   {
+    "id": "4-9",
+    "ja": "私は来年、車を買うつもりです。",
+    "en": "I'm going to buy a car next year."
+   },
+   {
+    "id": "4-10",
+    "ja": "すぐに戻ります。",
+    "en": "I'll be right back."
+   },
+   {
+    "id": "4-11",
+    "ja": "彼は明日来ないでしょう。",
+    "en": "He won't come tomorrow."
+   },
+   {
+    "id": "4-12",
+    "ja": "今日は家でゆっくりするつもりです。",
+    "en": "I'm going to relax at home today."
+   },
+   {
+    "id": "4-13",
+    "ja": "窓を開けましょうか。",
+    "en": "Shall I open the window?"
+   },
+   {
+    "id": "4-14",
+    "ja": "この夏、海に行くつもりです。",
+    "en": "I'm going to go to the beach this summer."
+   },
+   {
+    "id": "4-15",
+    "ja": "私はコーヒーにします。",
+    "en": "I'll have coffee."
+   },
+   {
+    "id": "4-16",
+    "ja": "明日は晴れるでしょうか。",
+    "en": "Will it be sunny tomorrow?"
+   },
+   {
+    "id": "4-17",
+    "ja": "彼女は来月30歳になります。",
+    "en": "She will be thirty next month."
+   },
+   {
+    "id": "4-18",
+    "ja": "今晩はパスタを作るつもりです。",
+    "en": "I'm going to make pasta tonight."
+   },
+   {
+    "id": "4-19",
+    "ja": "私は二度と遅刻しません。",
+    "en": "I won't be late again."
+   },
+   {
+    "id": "4-20",
+    "ja": "空が暗い。雨が降りそうだ。",
+    "en": "The sky is dark. It's going to rain."
+   },
+   {
+    "id": "4-21",
+    "ja": "駅まで車で送りますよ。",
+    "en": "I'll drive you to the station."
+   },
+   {
+    "id": "4-22",
+    "ja": "私たちは来週、引っ越す予定です。",
+    "en": "We're going to move next week."
+   },
+   {
+    "id": "4-23",
+    "ja": "そのパーティーには行かないつもりです。",
+    "en": "I'm not going to go to the party."
+   },
+   {
+    "id": "4-24",
+    "ja": "いつ日本に戻ってきますか。",
+    "en": "When will you come back to Japan?"
+   },
+   {
+    "id": "4-25",
+    "ja": "明日の朝、メールを送ります。",
+    "en": "I'll send you an email tomorrow morning."
+   },
+   {
+    "id": "4-26",
+    "ja": "今年はもっと運動するつもりです。",
+    "en": "I'm going to exercise more this year."
+   },
+   {
+    "id": "4-27",
+    "ja": "心配しないで。大丈夫だよ。",
+    "en": "Don't worry. It'll be fine."
+   },
+   {
+    "id": "4-28",
+    "ja": "彼は来年留学する予定です。",
+    "en": "He's going to study abroad next year."
+   },
+   {
+    "id": "4-29",
+    "ja": "誰がその会議に出席しますか。",
+    "en": "Who will attend the meeting?"
+   },
+   {
+    "id": "4-30",
+    "ja": "私はこの本を今日中に読み終えるつもりです。",
+    "en": "I'm going to finish this book today."
+   }
+  ]
+ },
+ {
+  "level": 5,
+  "grammar": "進行形",
+  "questions": [
+   {
+    "id": "5-1",
+    "ja": "今、夕食を作っています。",
+    "en": "I'm making dinner now."
+   },
+   {
+    "id": "5-2",
+    "ja": "彼は今シャワーを浴びています。",
+    "en": "He's taking a shower now."
+   },
+   {
+    "id": "5-3",
+    "ja": "外は雨が降っています。",
+    "en": "It's raining outside."
+   },
+   {
+    "id": "5-4",
+    "ja": "何をしているのですか。",
+    "en": "What are you doing?"
+   },
+   {
+    "id": "5-5",
+    "ja": "子どもたちは公園で遊んでいます。",
+    "en": "The children are playing in the park."
+   },
+   {
+    "id": "5-6",
+    "ja": "私は今、本を読んでいます。",
+    "en": "I'm reading a book now."
+   },
+   {
+    "id": "5-7",
+    "ja": "彼女は電話で話しています。",
+    "en": "She's talking on the phone."
+   },
+   {
+    "id": "5-8",
+    "ja": "電話が鳴ったとき、私は寝ていました。",
+    "en": "I was sleeping when the phone rang."
+   },
+   {
+    "id": "5-9",
+    "ja": "昨日の8時ごろ、私はテレビを見ていました。",
+    "en": "I was watching TV at about eight last night."
+   },
+   {
+    "id": "5-10",
+    "ja": "私は最近、英語を勉強しています。",
+    "en": "I'm studying English these days."
+   },
+   {
+    "id": "5-11",
+    "ja": "彼らは何を話しているのですか。",
+    "en": "What are they talking about?"
+   },
+   {
+    "id": "5-12",
+    "ja": "彼は駅で私を待っています。",
+    "en": "He's waiting for me at the station."
+   },
+   {
+    "id": "5-13",
+    "ja": "私たちはその時、昼ごはんを食べていました。",
+    "en": "We were having lunch at that time."
+   },
+   {
+    "id": "5-14",
+    "ja": "雪が降り始めています。",
+    "en": "It's starting to snow."
+   },
+   {
+    "id": "5-15",
+    "ja": "赤ちゃんが泣いています。",
+    "en": "The baby is crying."
+   },
+   {
+    "id": "5-16",
+    "ja": "彼女はキッチンで皿を洗っています。",
+    "en": "She's washing the dishes in the kitchen."
+   },
+   {
+    "id": "5-17",
+    "ja": "私は明日、友達と夕食を食べる予定です。",
+    "en": "I'm having dinner with my friend tomorrow."
+   },
+   {
+    "id": "5-18",
+    "ja": "あなたが電話したとき、私は運転していました。",
+    "en": "I was driving when you called."
+   },
+   {
+    "id": "5-19",
+    "ja": "誰がピアノを弾いているのですか。",
+    "en": "Who's playing the piano?"
+   },
+   {
+    "id": "5-20",
+    "ja": "父は庭で花に水をあげています。",
+    "en": "My father is watering the flowers in the garden."
+   },
+   {
+    "id": "5-21",
+    "ja": "私は今、新しい仕事を探しています。",
+    "en": "I'm looking for a new job now."
+   },
+   {
+    "id": "5-22",
+    "ja": "彼女はいつも文句を言っています。",
+    "en": "She's always complaining."
+   },
+   {
+    "id": "5-23",
+    "ja": "私たちは今、駅に向かっています。",
+    "en": "We're heading to the station now."
+   },
+   {
+    "id": "5-24",
+    "ja": "物価が上がってきています。",
+    "en": "Prices are going up."
+   },
+   {
+    "id": "5-25",
+    "ja": "昨日の午後は何をしていましたか。",
+    "en": "What were you doing yesterday afternoon?"
+   },
+   {
+    "id": "5-26",
+    "ja": "彼は今、髪を切ってもらっています。",
+    "en": "He's getting a haircut now."
+   },
+   {
+    "id": "5-27",
+    "ja": "猫がソファの上で寝ています。",
+    "en": "The cat is sleeping on the sofa."
+   },
+   {
+    "id": "5-28",
+    "ja": "私はその時、シャワーを浴びていました。",
+    "en": "I was taking a shower then."
+   },
+   {
+    "id": "5-29",
+    "ja": "彼らは来週、結婚します。",
+    "en": "They're getting married next week."
+   },
+   {
+    "id": "5-30",
+    "ja": "私の英語は少しずつ上達しています。",
+    "en": "My English is getting better little by little."
+   }
+  ]
+ },
+ {
+  "level": 6,
+  "grammar": "助動詞（can / should / must）",
+  "questions": [
+   {
+    "id": "6-1",
+    "ja": "もう寝たほうがいいよ。",
+    "en": "You should go to bed now."
+   },
+   {
+    "id": "6-2",
+    "ja": "私は泳げます。",
+    "en": "I can swim."
+   },
+   {
+    "id": "6-3",
+    "ja": "窓を開けてもいいですか。",
+    "en": "Can I open the window?"
+   },
+   {
+    "id": "6-4",
+    "ja": "あなたは医者に行くべきです。",
+    "en": "You should see a doctor."
+   },
+   {
+    "id": "6-5",
+    "ja": "私はもう行かなければなりません。",
+    "en": "I have to go now."
+   },
+   {
+    "id": "6-6",
+    "ja": "彼はギターが弾けません。",
+    "en": "He can't play the guitar."
+   },
+   {
+    "id": "6-7",
+    "ja": "ここで写真を撮ってはいけません。",
+    "en": "You must not take pictures here."
+   },
+   {
+    "id": "6-8",
+    "ja": "塩を取ってもらえますか。",
+    "en": "Can you pass me the salt?"
+   },
+   {
+    "id": "6-9",
+    "ja": "明日は早く起きなければなりません。",
+    "en": "I have to get up early tomorrow."
+   },
+   {
+    "id": "6-10",
+    "ja": "傘を持っていったほうがいいよ。",
+    "en": "You should take an umbrella."
+   },
+   {
+    "id": "6-11",
+    "ja": "彼女は3か国語を話せます。",
+    "en": "She can speak three languages."
+   },
+   {
+    "id": "6-12",
+    "ja": "心配する必要はありません。",
+    "en": "You don't have to worry."
+   },
+   {
+    "id": "6-13",
+    "ja": "それは本当のはずがない。",
+    "en": "That can't be true."
+   },
+   {
+    "id": "6-14",
+    "ja": "彼は疲れているに違いない。",
+    "en": "He must be tired."
+   },
+   {
+    "id": "6-15",
+    "ja": "何か手伝えることはありますか。",
+    "en": "Can I help you with anything?"
+   },
+   {
+    "id": "6-16",
+    "ja": "もっと野菜を食べたほうがいいですよ。",
+    "en": "You should eat more vegetables."
+   },
+   {
+    "id": "6-17",
+    "ja": "私は昨日、早く帰らなければなりませんでした。",
+    "en": "I had to go home early yesterday."
+   },
+   {
+    "id": "6-18",
+    "ja": "今日は雨が降るかもしれません。",
+    "en": "It may rain today."
+   },
+   {
+    "id": "6-19",
+    "ja": "もう少しゆっくり話してもらえますか。",
+    "en": "Could you speak a little more slowly?"
+   },
+   {
+    "id": "6-20",
+    "ja": "私は昨夜眠れませんでした。",
+    "en": "I couldn't sleep last night."
+   },
+   {
+    "id": "6-21",
+    "ja": "ここに駐車してもいいですか。",
+    "en": "May I park here?"
+   },
+   {
+    "id": "6-22",
+    "ja": "そんなに働きすぎないほうがいいよ。",
+    "en": "You shouldn't work so hard."
+   },
+   {
+    "id": "6-23",
+    "ja": "明日は会社に行かなくていいです。",
+    "en": "I don't have to go to work tomorrow."
+   },
+   {
+    "id": "6-24",
+    "ja": "彼はもう家に着いているかもしれない。",
+    "en": "He might be home already."
+   },
+   {
+    "id": "6-25",
+    "ja": "何を持っていけばいいですか。",
+    "en": "What should I bring?"
+   },
+   {
+    "id": "6-26",
+    "ja": "子どもの頃は速く走れました。",
+    "en": "I could run fast when I was a child."
+   },
+   {
+    "id": "6-27",
+    "ja": "シートベルトを締めなければなりません。",
+    "en": "You must wear a seat belt."
+   },
+   {
+    "id": "6-28",
+    "ja": "駅までの道を教えてもらえますか。",
+    "en": "Could you tell me the way to the station?"
+   },
+   {
+    "id": "6-29",
+    "ja": "今夜は外食しませんか。",
+    "en": "Shall we eat out tonight?"
+   },
+   {
+    "id": "6-30",
+    "ja": "彼女は今忙しいはずです。",
+    "en": "She should be busy now."
+   }
+  ]
+ },
+ {
+  "level": 7,
+  "grammar": "比較",
+  "questions": [
+   {
+    "id": "7-1",
+    "ja": "この店はあの店より安い。",
+    "en": "This store is cheaper than that one."
+   },
+   {
+    "id": "7-2",
+    "ja": "彼は私より背が高い。",
+    "en": "He is taller than me."
+   },
+   {
+    "id": "7-3",
+    "ja": "今日は昨日より暑い。",
+    "en": "Today is hotter than yesterday."
+   },
+   {
+    "id": "7-4",
+    "ja": "これはこの店で一番おいしいケーキです。",
+    "en": "This is the best cake in this shop."
+   },
+   {
+    "id": "7-5",
+    "ja": "富士山は日本で一番高い山です。",
+    "en": "Mt. Fuji is the highest mountain in Japan."
+   },
+   {
+    "id": "7-6",
+    "ja": "私の姉は私と同じくらいの身長です。",
+    "en": "My sister is as tall as me."
+   },
+   {
+    "id": "7-7",
+    "ja": "電車のほうがバスより速いです。",
+    "en": "The train is faster than the bus."
+   },
+   {
+    "id": "7-8",
+    "ja": "この本はあの本より面白い。",
+    "en": "This book is more interesting than that one."
+   },
+   {
+    "id": "7-9",
+    "ja": "私は夏より冬のほうが好きです。",
+    "en": "I like winter better than summer."
+   },
+   {
+    "id": "7-10",
+    "ja": "彼女はクラスで一番速く走ります。",
+    "en": "She runs the fastest in the class."
+   },
+   {
+    "id": "7-11",
+    "ja": "今日はいつもより混んでいます。",
+    "en": "It's more crowded than usual today."
+   },
+   {
+    "id": "7-12",
+    "ja": "この問題は思ったほど難しくなかった。",
+    "en": "This problem wasn't as difficult as I thought."
+   },
+   {
+    "id": "7-13",
+    "ja": "もっと大きいサイズはありますか。",
+    "en": "Do you have a bigger size?"
+   },
+   {
+    "id": "7-14",
+    "ja": "これは今までで一番いい映画です。",
+    "en": "This is the best movie I've ever seen."
+   },
+   {
+    "id": "7-15",
+    "ja": "私の部屋はあなたの部屋ほど広くありません。",
+    "en": "My room isn't as big as yours."
+   },
+   {
+    "id": "7-16",
+    "ja": "健康はお金より大切です。",
+    "en": "Health is more important than money."
+   },
+   {
+    "id": "7-17",
+    "ja": "彼は前よりずっと元気そうに見える。",
+    "en": "He looks much better than before."
+   },
+   {
+    "id": "7-18",
+    "ja": "できるだけ早く来てください。",
+    "en": "Please come as soon as possible."
+   },
+   {
+    "id": "7-19",
+    "ja": "東京は大阪より人が多い。",
+    "en": "Tokyo has more people than Osaka."
+   },
+   {
+    "id": "7-20",
+    "ja": "どちらの色のほうが好きですか。",
+    "en": "Which color do you like better?"
+   },
+   {
+    "id": "7-21",
+    "ja": "これが一番安い方法です。",
+    "en": "This is the cheapest way."
+   },
+   {
+    "id": "7-22",
+    "ja": "私の英語は去年よりうまくなった。",
+    "en": "My English is better than last year."
+   },
+   {
+    "id": "7-23",
+    "ja": "彼女は家族の中で一番早く起きる。",
+    "en": "She gets up the earliest in her family."
+   },
+   {
+    "id": "7-24",
+    "ja": "このスマホは私のより軽い。",
+    "en": "This smartphone is lighter than mine."
+   },
+   {
+    "id": "7-25",
+    "ja": "今週は先週ほど忙しくない。",
+    "en": "This week isn't as busy as last week."
+   },
+   {
+    "id": "7-26",
+    "ja": "もう少し安いものはありますか。",
+    "en": "Do you have anything a little cheaper?"
+   },
+   {
+    "id": "7-27",
+    "ja": "彼は私の2倍の量を食べる。",
+    "en": "He eats twice as much as I do."
+   },
+   {
+    "id": "7-28",
+    "ja": "一年で一番好きな季節はいつですか。",
+    "en": "What's your favorite season of the year?"
+   },
+   {
+    "id": "7-29",
+    "ja": "彼女は私が思っていたよりずっと若かった。",
+    "en": "She was much younger than I thought."
+   },
+   {
+    "id": "7-30",
+    "ja": "歩いて行くほうが楽しい。",
+    "en": "Walking is more fun."
+   }
+  ]
+ },
+ {
+  "level": 8,
+  "grammar": "不定詞",
+  "questions": [
+   {
+    "id": "8-1",
+    "ja": "何か飲むものが欲しい。",
+    "en": "I want something to drink."
+   },
+   {
+    "id": "8-2",
+    "ja": "私は英語を勉強するために早く起きます。",
+    "en": "I get up early to study English."
+   },
+   {
+    "id": "8-3",
+    "ja": "私の夢は世界中を旅行することです。",
+    "en": "My dream is to travel around the world."
+   },
+   {
+    "id": "8-4",
+    "ja": "あなたに会えてうれしいです。",
+    "en": "I'm glad to see you."
+   },
+   {
+    "id": "8-5",
+    "ja": "今日はやることがたくさんあります。",
+    "en": "I have a lot of things to do today."
+   },
+   {
+    "id": "8-6",
+    "ja": "彼はパンを買うためにコンビニに行った。",
+    "en": "He went to the convenience store to buy bread."
+   },
+   {
+    "id": "8-7",
+    "ja": "私はピアノを習いたい。",
+    "en": "I want to learn the piano."
+   },
+   {
+    "id": "8-8",
+    "ja": "この漢字の読み方を知っていますか。",
+    "en": "Do you know how to read this kanji?"
+   },
+   {
+    "id": "8-9",
+    "ja": "私は彼に手伝ってほしい。",
+    "en": "I want him to help me."
+   },
+   {
+    "id": "8-10",
+    "ja": "その知らせを聞いて驚きました。",
+    "en": "I was surprised to hear the news."
+   },
+   {
+    "id": "8-11",
+    "ja": "今日は何か読むものを持っていますか。",
+    "en": "Do you have anything to read today?"
+   },
+   {
+    "id": "8-12",
+    "ja": "毎朝ジョギングすることにしました。",
+    "en": "I decided to jog every morning."
+   },
+   {
+    "id": "8-13",
+    "ja": "彼女は私に待つように言った。",
+    "en": "She told me to wait."
+   },
+   {
+    "id": "8-14",
+    "ja": "英語を話すのは難しい。",
+    "en": "It's difficult to speak English."
+   },
+   {
+    "id": "8-15",
+    "ja": "この辺りで座る場所はありますか。",
+    "en": "Is there a place to sit around here?"
+   },
+   {
+    "id": "8-16",
+    "ja": "母は私に部屋を片付けるように頼んだ。",
+    "en": "My mother asked me to clean my room."
+   },
+   {
+    "id": "8-17",
+    "ja": "何を買えばいいかわかりません。",
+    "en": "I don't know what to buy."
+   },
+   {
+    "id": "8-18",
+    "ja": "彼は試験に合格するために一生懸命勉強した。",
+    "en": "He studied hard to pass the exam."
+   },
+   {
+    "id": "8-19",
+    "ja": "今日は料理をする時間がない。",
+    "en": "I don't have time to cook today."
+   },
+   {
+    "id": "8-20",
+    "ja": "傘を持っていくのを忘れた。",
+    "en": "I forgot to bring my umbrella."
+   },
+   {
+    "id": "8-21",
+    "ja": "私たちは駅で会う約束をした。",
+    "en": "We promised to meet at the station."
+   },
+   {
+    "id": "8-22",
+    "ja": "あなたと話せて楽しかったです。",
+    "en": "It was nice to talk to you."
+   },
+   {
+    "id": "8-23",
+    "ja": "彼はタバコをやめようとしている。",
+    "en": "He's trying to quit smoking."
+   },
+   {
+    "id": "8-24",
+    "ja": "どこに行けばいいか教えてください。",
+    "en": "Please tell me where to go."
+   },
+   {
+    "id": "8-25",
+    "ja": "新しい言語を学ぶのは楽しい。",
+    "en": "It's fun to learn a new language."
+   },
+   {
+    "id": "8-26",
+    "ja": "彼女は医者になるために一生懸命勉強している。",
+    "en": "She's studying hard to become a doctor."
+   },
+   {
+    "id": "8-27",
+    "ja": "私はもう一度そこに行きたい。",
+    "en": "I want to go there again."
+   },
+   {
+    "id": "8-28",
+    "ja": "このスープは熱すぎて飲めない。",
+    "en": "This soup is too hot to drink."
+   },
+   {
+    "id": "8-29",
+    "ja": "彼は親切にも駅まで送ってくれた。",
+    "en": "He was kind enough to drive me to the station."
+   },
+   {
+    "id": "8-30",
+    "ja": "何か食べるものを買ってきましょうか。",
+    "en": "Shall I buy something to eat?"
+   }
+  ]
+ },
+ {
+  "level": 9,
+  "grammar": "動名詞",
+  "questions": [
+   {
+    "id": "9-1",
+    "ja": "料理するのは楽しい。",
+    "en": "Cooking is fun."
+   },
+   {
+    "id": "9-2",
+    "ja": "私は映画を見るのが好きです。",
+    "en": "I like watching movies."
+   },
+   {
+    "id": "9-3",
+    "ja": "彼は話すのをやめた。",
+    "en": "He stopped talking."
+   },
+   {
+    "id": "9-4",
+    "ja": "窓を開けてもかまいませんか。",
+    "en": "Do you mind if I open the window?"
+   },
+   {
+    "id": "9-5",
+    "ja": "私は写真を撮るのが得意です。",
+    "en": "I'm good at taking pictures."
+   },
+   {
+    "id": "9-6",
+    "ja": "朝早く起きるのは難しい。",
+    "en": "Getting up early is hard."
+   },
+   {
+    "id": "9-7",
+    "ja": "彼女は歌うのが大好きです。",
+    "en": "She loves singing."
+   },
+   {
+    "id": "9-8",
+    "ja": "部屋の掃除は終わりましたか。",
+    "en": "Have you finished cleaning your room?"
+   },
+   {
+    "id": "9-9",
+    "ja": "あなたに会えるのを楽しみにしています。",
+    "en": "I'm looking forward to seeing you."
+   },
+   {
+    "id": "9-10",
+    "ja": "私は毎晩寝る前に本を読みます。",
+    "en": "I read a book before going to bed every night."
+   },
+   {
+    "id": "9-11",
+    "ja": "彼はさよならも言わずに出て行った。",
+    "en": "He left without saying goodbye."
+   },
+   {
+    "id": "9-12",
+    "ja": "誘ってくれてありがとう。",
+    "en": "Thank you for inviting me."
+   },
+   {
+    "id": "9-13",
+    "ja": "私の趣味は古い映画を見ることです。",
+    "en": "My hobby is watching old movies."
+   },
+   {
+    "id": "9-14",
+    "ja": "雨が降り始めた。",
+    "en": "It started raining."
+   },
+   {
+    "id": "9-15",
+    "ja": "私は人前で話すのが苦手です。",
+    "en": "I'm not good at speaking in public."
+   },
+   {
+    "id": "9-16",
+    "ja": "ジムに通うのをやめました。",
+    "en": "I quit going to the gym."
+   },
+   {
+    "id": "9-17",
+    "ja": "コーヒーを飲みに行くのはどう？",
+    "en": "How about going for coffee?"
+   },
+   {
+    "id": "9-18",
+    "ja": "彼女は早起きに慣れている。",
+    "en": "She's used to getting up early."
+   },
+   {
+    "id": "9-19",
+    "ja": "宿題をするのを忘れないでね。",
+    "en": "Don't forget to do your homework."
+   },
+   {
+    "id": "9-20",
+    "ja": "私はその店に行ったのを覚えています。",
+    "en": "I remember going to that store."
+   },
+   {
+    "id": "9-21",
+    "ja": "散歩に行きたい気分です。",
+    "en": "I feel like going for a walk."
+   },
+   {
+    "id": "9-22",
+    "ja": "お待たせしてすみません。",
+    "en": "I'm sorry for keeping you waiting."
+   },
+   {
+    "id": "9-23",
+    "ja": "彼は泳ぎに行くのが好きではない。",
+    "en": "He doesn't like going swimming."
+   },
+   {
+    "id": "9-24",
+    "ja": "英語を勉強することは大切です。",
+    "en": "Studying English is important."
+   },
+   {
+    "id": "9-25",
+    "ja": "そのレストランは行く価値がある。",
+    "en": "That restaurant is worth going to."
+   },
+   {
+    "id": "9-26",
+    "ja": "彼女はずっと笑い続けた。",
+    "en": "She kept laughing."
+   },
+   {
+    "id": "9-27",
+    "ja": "私はスマホを見ながら歩くのを避けている。",
+    "en": "I avoid looking at my phone while walking."
+   },
+   {
+    "id": "9-28",
+    "ja": "ドアに鍵をかけたかどうか思い出せない。",
+    "en": "I can't remember locking the door."
+   },
+   {
+    "id": "9-29",
+    "ja": "朝食を食べてから家を出ました。",
+    "en": "I left home after eating breakfast."
+   },
+   {
+    "id": "9-30",
+    "ja": "彼は料理することに興味がある。",
+    "en": "He's interested in cooking."
+   }
+  ]
+ },
+ {
+  "level": 10,
+  "grammar": "現在完了",
+  "questions": [
+   {
+    "id": "10-1",
+    "ja": "京都に行ったことがありますか。",
+    "en": "Have you ever been to Kyoto?"
+   },
+   {
+    "id": "10-2",
+    "ja": "私はもう昼ごはんを食べました。",
+    "en": "I've already had lunch."
+   },
+   {
+    "id": "10-3",
+    "ja": "彼は3年間ここに住んでいます。",
+    "en": "He has lived here for three years."
+   },
+   {
+    "id": "10-4",
+    "ja": "私はまだその映画を見ていません。",
+    "en": "I haven't seen the movie yet."
+   },
+   {
+    "id": "10-5",
+    "ja": "彼女は財布をなくしてしまった。",
+    "en": "She has lost her wallet."
+   },
+   {
+    "id": "10-6",
+    "ja": "私たちは子どもの頃からの知り合いです。",
+    "en": "We have known each other since we were children."
+   },
+   {
+    "id": "10-7",
+    "ja": "私は寿司を食べたことがありません。",
+    "en": "I've never eaten sushi."
+   },
+   {
+    "id": "10-8",
+    "ja": "もう宿題は終わりましたか。",
+    "en": "Have you finished your homework yet?"
+   },
+   {
+    "id": "10-9",
+    "ja": "彼はちょうど家に着いたところです。",
+    "en": "He has just arrived home."
+   },
+   {
+    "id": "10-10",
+    "ja": "私はこの本を3回読んだことがあります。",
+    "en": "I have read this book three times."
+   },
+   {
+    "id": "10-11",
+    "ja": "今朝からずっと雨が降っています。",
+    "en": "It has been raining since this morning."
+   },
+   {
+    "id": "10-12",
+    "ja": "私は先週からずっと忙しい。",
+    "en": "I've been busy since last week."
+   },
+   {
+    "id": "10-13",
+    "ja": "彼女はもう帰ってしまいました。",
+    "en": "She has already gone home."
+   },
+   {
+    "id": "10-14",
+    "ja": "あなたはどのくらい英語を勉強していますか。",
+    "en": "How long have you been studying English?"
+   },
+   {
+    "id": "10-15",
+    "ja": "最近彼に会っていません。",
+    "en": "I haven't seen him recently."
+   },
+   {
+    "id": "10-16",
+    "ja": "私はこんなにきれいな景色を見たことがない。",
+    "en": "I've never seen such a beautiful view."
+   },
+   {
+    "id": "10-17",
+    "ja": "彼らは結婚して10年になります。",
+    "en": "They have been married for ten years."
+   },
+   {
+    "id": "10-18",
+    "ja": "私は2時間ずっとあなたを待っています。",
+    "en": "I've been waiting for you for two hours."
+   },
+   {
+    "id": "10-19",
+    "ja": "もう決めましたか。",
+    "en": "Have you decided yet?"
+   },
+   {
+    "id": "10-20",
+    "ja": "私は鍵をなくしたので家に入れない。",
+    "en": "I've lost my key, so I can't get into my house."
+   },
+   {
+    "id": "10-21",
+    "ja": "今年は何回旅行に行きましたか。",
+    "en": "How many times have you traveled this year?"
+   },
+   {
+    "id": "10-22",
+    "ja": "彼はまだ起きていません。",
+    "en": "He hasn't gotten up yet."
+   },
+   {
+    "id": "10-23",
+    "ja": "私はちょうど駅に着いたところです。",
+    "en": "I've just arrived at the station."
+   },
+   {
+    "id": "10-24",
+    "ja": "私は海外に住んだことがありません。",
+    "en": "I've never lived abroad."
+   },
+   {
+    "id": "10-25",
+    "ja": "彼女は髪を切りました。前と違って見えます。",
+    "en": "She has cut her hair. She looks different."
+   },
+   {
+    "id": "10-26",
+    "ja": "私は昨日からほとんど何も食べていません。",
+    "en": "I've hardly eaten anything since yesterday."
+   },
+   {
+    "id": "10-27",
+    "ja": "このアプリを使ったことがありますか。",
+    "en": "Have you ever used this app?"
+   },
+   {
+    "id": "10-28",
+    "ja": "天気がよくなってきた。",
+    "en": "The weather has gotten better."
+   },
+   {
+    "id": "10-29",
+    "ja": "私は大学を卒業してからずっとこの町に住んでいる。",
+    "en": "I've lived in this town since I graduated from college."
+   },
+   {
+    "id": "10-30",
+    "ja": "そのニュースはもう聞きましたか。",
+    "en": "Have you heard the news yet?"
+   }
+  ]
+ },
+ {
+  "level": 11,
+  "grammar": "受動態",
+  "questions": [
+   {
+    "id": "11-1",
+    "ja": "この寺は600年前に建てられた。",
+    "en": "This temple was built 600 years ago."
+   },
+   {
+    "id": "11-2",
+    "ja": "この本は多くの人に読まれている。",
+    "en": "This book is read by many people."
+   },
+   {
+    "id": "11-3",
+    "ja": "英語は世界中で話されている。",
+    "en": "English is spoken all over the world."
+   },
+   {
+    "id": "11-4",
+    "ja": "私の自転車が盗まれた。",
+    "en": "My bike was stolen."
+   },
+   {
+    "id": "11-5",
+    "ja": "その店は月曜日は閉まっています。",
+    "en": "The store is closed on Mondays."
+   },
+   {
+    "id": "11-6",
+    "ja": "このケーキは母によって作られた。",
+    "en": "This cake was made by my mother."
+   },
+   {
+    "id": "11-7",
+    "ja": "私はパーティーに招待された。",
+    "en": "I was invited to the party."
+   },
+   {
+    "id": "11-8",
+    "ja": "その試合は雨で中止された。",
+    "en": "The game was canceled because of the rain."
+   },
+   {
+    "id": "11-9",
+    "ja": "この写真は京都で撮られた。",
+    "en": "This picture was taken in Kyoto."
+   },
+   {
+    "id": "11-10",
+    "ja": "彼は友達に「ケン」と呼ばれている。",
+    "en": "He's called Ken by his friends."
+   },
+   {
+    "id": "11-11",
+    "ja": "窓が割られていた。",
+    "en": "The window was broken."
+   },
+   {
+    "id": "11-12",
+    "ja": "その映画は日本でとても人気がある。",
+    "en": "That movie is very popular in Japan."
+   },
+   {
+    "id": "11-13",
+    "ja": "私は雨に降られた。",
+    "en": "I got caught in the rain."
+   },
+   {
+    "id": "11-14",
+    "ja": "このワインはフランスで作られている。",
+    "en": "This wine is made in France."
+   },
+   {
+    "id": "11-15",
+    "ja": "その会議は来週開かれる予定です。",
+    "en": "The meeting will be held next week."
+   },
+   {
+    "id": "11-16",
+    "ja": "私の名前が呼ばれた。",
+    "en": "My name was called."
+   },
+   {
+    "id": "11-17",
+    "ja": "この部屋は毎日掃除されている。",
+    "en": "This room is cleaned every day."
+   },
+   {
+    "id": "11-18",
+    "ja": "私は彼の話に驚いた。",
+    "en": "I was surprised by his story."
+   },
+   {
+    "id": "11-19",
+    "ja": "その歌は若い人たちに愛されている。",
+    "en": "That song is loved by young people."
+   },
+   {
+    "id": "11-20",
+    "ja": "私の荷物はまだ届けられていない。",
+    "en": "My package hasn't been delivered yet."
+   },
+   {
+    "id": "11-21",
+    "ja": "その橋は今修理されているところです。",
+    "en": "The bridge is being repaired now."
+   },
+   {
+    "id": "11-22",
+    "ja": "私は道で外国人に話しかけられた。",
+    "en": "I was spoken to by a foreigner on the street."
+   },
+   {
+    "id": "11-23",
+    "ja": "その事故で3人がけがをした。",
+    "en": "Three people were injured in the accident."
+   },
+   {
+    "id": "11-24",
+    "ja": "私は結果にがっかりした。",
+    "en": "I was disappointed with the result."
+   },
+   {
+    "id": "11-25",
+    "ja": "この料理は何でできていますか。",
+    "en": "What is this dish made of?"
+   },
+   {
+    "id": "11-26",
+    "ja": "彼女はそのニュースに興奮していた。",
+    "en": "She was excited about the news."
+   },
+   {
+    "id": "11-27",
+    "ja": "この道具はどうやって使われるのですか。",
+    "en": "How is this tool used?"
+   },
+   {
+    "id": "11-28",
+    "ja": "空は雲で覆われていた。",
+    "en": "The sky was covered with clouds."
+   },
+   {
+    "id": "11-29",
+    "ja": "その店は30年前に開かれた。",
+    "en": "The store was opened thirty years ago."
+   },
+   {
+    "id": "11-30",
+    "ja": "私は子どもの頃、祖母に育てられた。",
+    "en": "I was raised by my grandmother when I was a child."
+   }
+  ]
+ },
+ {
+  "level": 12,
+  "grammar": "関係代名詞",
+  "questions": [
+   {
+    "id": "12-1",
+    "ja": "昨日会った人は私の先生です。",
+    "en": "The person I met yesterday is my teacher."
+   },
+   {
+    "id": "12-2",
+    "ja": "私には東京に住んでいる友達がいます。",
+    "en": "I have a friend who lives in Tokyo."
+   },
+   {
+    "id": "12-3",
+    "ja": "これは私が先週買った本です。",
+    "en": "This is the book I bought last week."
+   },
+   {
+    "id": "12-4",
+    "ja": "駅の近くにあるカフェに行きましょう。",
+    "en": "Let's go to the cafe that is near the station."
+   },
+   {
+    "id": "12-5",
+    "ja": "彼女が作ったケーキはとてもおいしかった。",
+    "en": "The cake she made was really good."
+   },
+   {
+    "id": "12-6",
+    "ja": "私は英語を話せる人を探しています。",
+    "en": "I'm looking for someone who can speak English."
+   },
+   {
+    "id": "12-7",
+    "ja": "これが私が生まれた町です。",
+    "en": "This is the town where I was born."
+   },
+   {
+    "id": "12-8",
+    "ja": "あなたが言ったことは本当ですか。",
+    "en": "Is what you said true?"
+   },
+   {
+    "id": "12-9",
+    "ja": "赤いシャツを着ている男性は私の兄です。",
+    "en": "The man who is wearing a red shirt is my brother."
+   },
+   {
+    "id": "12-10",
+    "ja": "私が一番好きな食べ物はラーメンです。",
+    "en": "The food I like best is ramen."
+   },
+   {
+    "id": "12-11",
+    "ja": "昨日見た映画はとても感動的だった。",
+    "en": "The movie I saw yesterday was very moving."
+   },
+   {
+    "id": "12-12",
+    "ja": "私には父親が医者の友達がいます。",
+    "en": "I have a friend whose father is a doctor."
+   },
+   {
+    "id": "12-13",
+    "ja": "それが私が遅れた理由です。",
+    "en": "That's the reason why I was late."
+   },
+   {
+    "id": "12-14",
+    "ja": "私が欲しいのは新しいパソコンです。",
+    "en": "What I want is a new computer."
+   },
+   {
+    "id": "12-15",
+    "ja": "彼はいつも私を助けてくれる人です。",
+    "en": "He's the person who always helps me."
+   },
+   {
+    "id": "12-16",
+    "ja": "あなたが探していた鍵はこれですか。",
+    "en": "Is this the key you were looking for?"
+   },
+   {
+    "id": "12-17",
+    "ja": "私たちが泊まったホテルは海の近くだった。",
+    "en": "The hotel we stayed at was near the sea."
+   },
+   {
+    "id": "12-18",
+    "ja": "彼女が勧めてくれた本を読みました。",
+    "en": "I read the book she recommended."
+   },
+   {
+    "id": "12-19",
+    "ja": "私が初めて彼に会った日を覚えています。",
+    "en": "I remember the day when I first met him."
+   },
+   {
+    "id": "12-20",
+    "ja": "そこで働いている人たちはみんな親切です。",
+    "en": "The people who work there are all kind."
+   },
+   {
+    "id": "12-21",
+    "ja": "これは私がずっと欲しかったバッグです。",
+    "en": "This is the bag I've always wanted."
+   },
+   {
+    "id": "12-22",
+    "ja": "彼が言ったことが理解できなかった。",
+    "en": "I couldn't understand what he said."
+   },
+   {
+    "id": "12-23",
+    "ja": "私が住んでいるアパートは駅から遠い。",
+    "en": "The apartment I live in is far from the station."
+   },
+   {
+    "id": "12-24",
+    "ja": "あなたが昨日話していた店はどこですか。",
+    "en": "Where is the store you were talking about yesterday?"
+   },
+   {
+    "id": "12-25",
+    "ja": "私には犬を3匹飼っている姉がいます。",
+    "en": "I have a sister who has three dogs."
+   },
+   {
+    "id": "12-26",
+    "ja": "これは祖父がくれた時計です。",
+    "en": "This is the watch my grandfather gave me."
+   },
+   {
+    "id": "12-27",
+    "ja": "私たちがよく行くレストランが閉店した。",
+    "en": "The restaurant we often go to has closed."
+   },
+   {
+    "id": "12-28",
+    "ja": "彼は私が一番信頼している人です。",
+    "en": "He's the person I trust the most."
+   },
+   {
+    "id": "12-29",
+    "ja": "私が必要なのは少しの休みです。",
+    "en": "What I need is a little rest."
+   },
+   {
+    "id": "12-30",
+    "ja": "窓からの眺めが美しい部屋を予約しました。",
+    "en": "I booked a room with a beautiful view from the window."
+   }
+  ]
+ },
+ {
+  "level": 13,
+  "grammar": "間接疑問",
+  "questions": [
+   {
+    "id": "13-1",
+    "ja": "駅がどこか知っていますか。",
+    "en": "Do you know where the station is?"
+   },
+   {
+    "id": "13-2",
+    "ja": "彼が何歳か知りません。",
+    "en": "I don't know how old he is."
+   },
+   {
+    "id": "13-3",
+    "ja": "今何時か教えてもらえますか。",
+    "en": "Could you tell me what time it is?"
+   },
+   {
+    "id": "13-4",
+    "ja": "彼女がなぜ怒っているのかわからない。",
+    "en": "I don't know why she is angry."
+   },
+   {
+    "id": "13-5",
+    "ja": "このバスがどこに行くか知っていますか。",
+    "en": "Do you know where this bus goes?"
+   },
+   {
+    "id": "13-6",
+    "ja": "彼がいつ来るか聞いてみます。",
+    "en": "I'll ask him when he's coming."
+   },
+   {
+    "id": "13-7",
+    "ja": "それがいくらだったか覚えていない。",
+    "en": "I don't remember how much it was."
+   },
+   {
+    "id": "13-8",
+    "ja": "何を注文すればいいか迷っています。",
+    "en": "I'm not sure what to order."
+   },
+   {
+    "id": "13-9",
+    "ja": "彼女が誰と話していたのか気になる。",
+    "en": "I wonder who she was talking to."
+   },
+   {
+    "id": "13-10",
+    "ja": "明日雨が降るかどうかわからない。",
+    "en": "I don't know if it will rain tomorrow."
+   },
+   {
+    "id": "13-11",
+    "ja": "どうやってここに来たのか教えてください。",
+    "en": "Please tell me how you got here."
+   },
+   {
+    "id": "13-12",
+    "ja": "彼がどこに住んでいるか知っていますか。",
+    "en": "Do you know where he lives?"
+   },
+   {
+    "id": "13-13",
+    "ja": "その店が何時に閉まるか確認します。",
+    "en": "I'll check what time the store closes."
+   },
+   {
+    "id": "13-14",
+    "ja": "私は彼が本当のことを言っているのか疑問に思う。",
+    "en": "I wonder if he's telling the truth."
+   },
+   {
+    "id": "13-15",
+    "ja": "彼女が何を欲しがっているのかわからない。",
+    "en": "I don't know what she wants."
+   },
+   {
+    "id": "13-16",
+    "ja": "次の電車がいつ来るか知っていますか。",
+    "en": "Do you know when the next train comes?"
+   },
+   {
+    "id": "13-17",
+    "ja": "あなたが何を言いたいのかわかります。",
+    "en": "I know what you mean."
+   },
+   {
+    "id": "13-18",
+    "ja": "この単語がどういう意味か教えてもらえますか。",
+    "en": "Can you tell me what this word means?"
+   },
+   {
+    "id": "13-19",
+    "ja": "彼がなぜ会社を辞めたのか誰も知らない。",
+    "en": "Nobody knows why he quit his job."
+   },
+   {
+    "id": "13-20",
+    "ja": "どちらの道を行けばいいかわからない。",
+    "en": "I don't know which way to go."
+   },
+   {
+    "id": "13-21",
+    "ja": "彼女がいつ戻るか聞いておきます。",
+    "en": "I'll ask when she'll be back."
+   },
+   {
+    "id": "13-22",
+    "ja": "彼が何を考えているのか全然わからない。",
+    "en": "I have no idea what he's thinking."
+   },
+   {
+    "id": "13-23",
+    "ja": "このパーティーに何人来るか知っていますか。",
+    "en": "Do you know how many people are coming to this party?"
+   },
+   {
+    "id": "13-24",
+    "ja": "鍵をどこに置いたか思い出せない。",
+    "en": "I can't remember where I put my keys."
+   },
+   {
+    "id": "13-25",
+    "ja": "彼女が来るかどうか確かめてください。",
+    "en": "Please check whether she's coming."
+   },
+   {
+    "id": "13-26",
+    "ja": "それがどれくらいかかるか教えてください。",
+    "en": "Please tell me how long it will take."
+   },
+   {
+    "id": "13-27",
+    "ja": "私たちがどこで会ったか覚えていますか。",
+    "en": "Do you remember where we met?"
+   },
+   {
+    "id": "13-28",
+    "ja": "誰がこの絵を描いたのか知りたい。",
+    "en": "I want to know who painted this picture."
+   },
+   {
+    "id": "13-29",
+    "ja": "彼がどうやってそれをしたのか不思議です。",
+    "en": "I wonder how he did that."
+   },
+   {
+    "id": "13-30",
+    "ja": "何が起きたのか説明してもらえますか。",
+    "en": "Could you explain what happened?"
+   }
+  ]
+ },
+ {
+  "level": 14,
+  "grammar": "使役・知覚動詞",
+  "questions": [
+   {
+    "id": "14-1",
+    "ja": "母は私に部屋を掃除させた。",
+    "en": "My mother made me clean my room."
+   },
+   {
+    "id": "14-2",
+    "ja": "私は彼に手伝ってもらった。",
+    "en": "I had him help me."
+   },
+   {
+    "id": "14-3",
+    "ja": "両親は私に一人暮らしをさせてくれた。",
+    "en": "My parents let me live alone."
+   },
+   {
+    "id": "14-4",
+    "ja": "私は髪を切ってもらった。",
+    "en": "I had my hair cut."
+   },
+   {
+    "id": "14-5",
+    "ja": "彼女が歌っているのを聞いた。",
+    "en": "I heard her singing."
+   },
+   {
+    "id": "14-6",
+    "ja": "私は彼が家に入るのを見た。",
+    "en": "I saw him enter the house."
+   },
+   {
+    "id": "14-7",
+    "ja": "ちょっと考えさせてください。",
+    "en": "Let me think about it."
+   },
+   {
+    "id": "14-8",
+    "ja": "彼の話は私を笑わせた。",
+    "en": "His story made me laugh."
+   },
+   {
+    "id": "14-9",
+    "ja": "私は車を修理してもらった。",
+    "en": "I had my car repaired."
+   },
+   {
+    "id": "14-10",
+    "ja": "誰かが私の名前を呼ぶのが聞こえた。",
+    "en": "I heard someone call my name."
+   },
+   {
+    "id": "14-11",
+    "ja": "先生は私たちに宿題を出させた。",
+    "en": "The teacher made us hand in our homework."
+   },
+   {
+    "id": "14-12",
+    "ja": "自己紹介させてください。",
+    "en": "Let me introduce myself."
+   },
+   {
+    "id": "14-13",
+    "ja": "私は地面が揺れるのを感じた。",
+    "en": "I felt the ground shake."
+   },
+   {
+    "id": "14-14",
+    "ja": "父は私に車を使わせてくれた。",
+    "en": "My father let me use his car."
+   },
+   {
+    "id": "14-15",
+    "ja": "この映画は私を悲しい気持ちにさせた。",
+    "en": "This movie made me feel sad."
+   },
+   {
+    "id": "14-16",
+    "ja": "私は彼が道を渡っているのを見た。",
+    "en": "I saw him crossing the street."
+   },
+   {
+    "id": "14-17",
+    "ja": "私は写真を撮ってもらった。",
+    "en": "I had my picture taken."
+   },
+   {
+    "id": "14-18",
+    "ja": "彼女は子どもたちを外で遊ばせた。",
+    "en": "She let the children play outside."
+   },
+   {
+    "id": "14-19",
+    "ja": "誰かがドアをノックするのが聞こえた。",
+    "en": "I heard someone knocking on the door."
+   },
+   {
+    "id": "14-20",
+    "ja": "私は弟に荷物を運ばせた。",
+    "en": "I made my brother carry the bags."
+   },
+   {
+    "id": "14-21",
+    "ja": "何かあったら知らせてください。",
+    "en": "Let me know if anything happens."
+   },
+   {
+    "id": "14-22",
+    "ja": "私は彼女が泣いているのに気づいた。",
+    "en": "I noticed her crying."
+   },
+   {
+    "id": "14-23",
+    "ja": "私はスマホの画面を直してもらった。",
+    "en": "I got my phone screen fixed."
+   },
+   {
+    "id": "14-24",
+    "ja": "上司は私を早く帰らせてくれた。",
+    "en": "My boss let me go home early."
+   },
+   {
+    "id": "14-25",
+    "ja": "私は猫が窓から飛び出すのを見た。",
+    "en": "I saw the cat jump out of the window."
+   },
+   {
+    "id": "14-26",
+    "ja": "その歌を聞くといつも元気になる。",
+    "en": "That song always makes me feel better."
+   },
+   {
+    "id": "14-27",
+    "ja": "私は息子に野菜を食べさせようとした。",
+    "en": "I tried to get my son to eat vegetables."
+   },
+   {
+    "id": "14-28",
+    "ja": "私は何かが焦げているにおいがした。",
+    "en": "I smelled something burning."
+   },
+   {
+    "id": "14-29",
+    "ja": "彼は私を1時間待たせた。",
+    "en": "He kept me waiting for an hour."
+   },
+   {
+    "id": "14-30",
+    "ja": "私は友達に駅まで送ってもらった。",
+    "en": "I got my friend to drive me to the station."
+   }
+  ]
+ },
+ {
+  "level": 15,
+  "grammar": "仮定法過去",
+  "questions": [
+   {
+    "id": "15-1",
+    "ja": "もっと時間があれば旅行するのに。",
+    "en": "If I had more time, I would travel."
+   },
+   {
+    "id": "15-2",
+    "ja": "もし私があなたなら、そうしないでしょう。",
+    "en": "If I were you, I wouldn't do that."
+   },
+   {
+    "id": "15-3",
+    "ja": "お金持ちだったらいいのに。",
+    "en": "I wish I were rich."
+   },
+   {
+    "id": "15-4",
+    "ja": "もし車があれば、ドライブに行けるのに。",
+    "en": "If I had a car, I could go for a drive."
+   },
+   {
+    "id": "15-5",
+    "ja": "英語がもっと上手に話せたらいいのに。",
+    "en": "I wish I could speak English better."
+   },
+   {
+    "id": "15-6",
+    "ja": "もし宝くじが当たったら、何をしますか。",
+    "en": "What would you do if you won the lottery?"
+   },
+   {
+    "id": "15-7",
+    "ja": "もし時間があれば手伝うんだけど。",
+    "en": "If I had time, I would help you."
+   },
+   {
+    "id": "15-8",
+    "ja": "彼の電話番号を知っていれば、電話するのに。",
+    "en": "If I knew his phone number, I would call him."
+   },
+   {
+    "id": "15-9",
+    "ja": "もっと近くに住んでいればいいのに。",
+    "en": "I wish I lived closer."
+   },
+   {
+    "id": "15-10",
+    "ja": "もし雨が降っていなければ、散歩に行くのに。",
+    "en": "If it weren't raining, I would go for a walk."
+   },
+   {
+    "id": "15-11",
+    "ja": "もし鳥だったら、空を飛べるのに。",
+    "en": "If I were a bird, I could fly."
+   },
+   {
+    "id": "15-12",
+    "ja": "彼がここにいてくれたらいいのに。",
+    "en": "I wish he were here."
+   },
+   {
+    "id": "15-13",
+    "ja": "もし1日休みがあったら、一日中寝ていたい。",
+    "en": "If I had a day off, I would sleep all day."
+   },
+   {
+    "id": "15-14",
+    "ja": "もしどこにでも住めるとしたら、どこに住みますか。",
+    "en": "If you could live anywhere, where would you live?"
+   },
+   {
+    "id": "15-15",
+    "ja": "猫を飼えたらいいのに。",
+    "en": "I wish I could have a cat."
+   },
+   {
+    "id": "15-16",
+    "ja": "もし私が背が高ければ、バスケットボールをするのに。",
+    "en": "If I were taller, I would play basketball."
+   },
+   {
+    "id": "15-17",
+    "ja": "もっと若ければ、留学するのに。",
+    "en": "If I were younger, I would study abroad."
+   },
+   {
+    "id": "15-18",
+    "ja": "明日が休みならいいのに。",
+    "en": "I wish tomorrow were a holiday."
+   },
+   {
+    "id": "15-19",
+    "ja": "もし彼女の住所を知っていたら、手紙を送るのに。",
+    "en": "If I knew her address, I would send her a letter."
+   },
+   {
+    "id": "15-20",
+    "ja": "もし魔法が使えたら、何をしたいですか。",
+    "en": "What would you like to do if you could use magic?"
+   },
+   {
+    "id": "15-21",
+    "ja": "もっと料理が上手だったらいいのに。",
+    "en": "I wish I were better at cooking."
+   },
+   {
+    "id": "15-22",
+    "ja": "もしあなたが社長だったら、何を変えますか。",
+    "en": "What would you change if you were the boss?"
+   },
+   {
+    "id": "15-23",
+    "ja": "もしもっと給料がよければ、その仕事を受けるのに。",
+    "en": "If the pay were better, I would take the job."
+   },
+   {
+    "id": "15-24",
+    "ja": "こんなに忙しくなければいいのに。",
+    "en": "I wish I weren't so busy."
+   },
+   {
+    "id": "15-25",
+    "ja": "もし彼が謝れば、許してあげるのに。",
+    "en": "If he apologized, I would forgive him."
+   },
+   {
+    "id": "15-26",
+    "ja": "もし犬が話せたら、何て言うだろう。",
+    "en": "If dogs could talk, what would they say?"
+   },
+   {
+    "id": "15-27",
+    "ja": "彼女がもっと正直だったらいいのに。",
+    "en": "I wish she were more honest."
+   },
+   {
+    "id": "15-28",
+    "ja": "もし私に兄弟がいたら、もっと楽しいだろう。",
+    "en": "If I had a brother, it would be more fun."
+   },
+   {
+    "id": "15-29",
+    "ja": "もしタイムマシンがあったら、過去に戻りたい。",
+    "en": "If I had a time machine, I would go back to the past."
+   },
+   {
+    "id": "15-30",
+    "ja": "もし疲れていなければ、一緒に行くのに。",
+    "en": "If I weren't tired, I would go with you."
+   }
+  ]
+ },
+ {
+  "level": 16,
+  "grammar": "過去完了・完了進行形",
+  "questions": [
+   {
+    "id": "16-1",
+    "ja": "着いたときには映画は始まっていた。",
+    "en": "When I arrived, the movie had already started."
+   },
+   {
+    "id": "16-2",
+    "ja": "駅に着いたときには電車は出てしまっていた。",
+    "en": "When I got to the station, the train had already left."
+   },
+   {
+    "id": "16-3",
+    "ja": "彼女はその前に一度も海外に行ったことがなかった。",
+    "en": "She had never been abroad before that."
+   },
+   {
+    "id": "16-4",
+    "ja": "私は1時間ずっと待っていた。",
+    "en": "I had been waiting for an hour."
+   },
+   {
+    "id": "16-5",
+    "ja": "私はずっと英語を勉強しています。",
+    "en": "I've been studying English for a long time."
+   },
+   {
+    "id": "16-6",
+    "ja": "家に帰ると、誰かが窓を割っていた。",
+    "en": "When I got home, someone had broken the window."
+   },
+   {
+    "id": "16-7",
+    "ja": "彼は朝からずっとテレビゲームをしている。",
+    "en": "He's been playing video games since this morning."
+   },
+   {
+    "id": "16-8",
+    "ja": "私は彼女に会う前に、彼女の写真を見たことがあった。",
+    "en": "I had seen her picture before I met her."
+   },
+   {
+    "id": "16-9",
+    "ja": "その店は私が行ったときにはもう閉まっていた。",
+    "en": "The store had already closed when I went there."
+   },
+   {
+    "id": "16-10",
+    "ja": "彼らは3時間ずっと話し続けている。",
+    "en": "They've been talking for three hours."
+   },
+   {
+    "id": "16-11",
+    "ja": "私は財布を家に忘れてきたことに気づいた。",
+    "en": "I realized I had left my wallet at home."
+   },
+   {
+    "id": "16-12",
+    "ja": "あなたは何時間ずっと勉強しているの？",
+    "en": "How long have you been studying?"
+   },
+   {
+    "id": "16-13",
+    "ja": "私たちが着く前に、彼はもう食べ終わっていた。",
+    "en": "He had already finished eating before we arrived."
+   },
+   {
+    "id": "16-14",
+    "ja": "最近よく眠れていない。",
+    "en": "I haven't been sleeping well lately."
+   },
+   {
+    "id": "16-15",
+    "ja": "彼女は泣いていたように見えた。",
+    "en": "She looked like she had been crying."
+   },
+   {
+    "id": "16-16",
+    "ja": "私はその日まで寿司を食べたことがなかった。",
+    "en": "I had never eaten sushi until that day."
+   },
+   {
+    "id": "16-17",
+    "ja": "彼は10年間その会社で働いていた。",
+    "en": "He had worked for the company for ten years."
+   },
+   {
+    "id": "16-18",
+    "ja": "朝からずっと雨が降り続いている。",
+    "en": "It's been raining since morning."
+   },
+   {
+    "id": "16-19",
+    "ja": "私が電話したとき、彼女はもう寝てしまっていた。",
+    "en": "She had already gone to bed when I called."
+   },
+   {
+    "id": "16-20",
+    "ja": "私は昨日買った本をなくしてしまった。",
+    "en": "I lost the book I had bought the day before."
+   },
+   {
+    "id": "16-21",
+    "ja": "私はこの日をずっと楽しみにしていました。",
+    "en": "I've been looking forward to this day."
+   },
+   {
+    "id": "16-22",
+    "ja": "彼は医者になる前、教師をしていた。",
+    "en": "He had been a teacher before he became a doctor."
+   },
+   {
+    "id": "16-23",
+    "ja": "最近何をしていたの？",
+    "en": "What have you been up to lately?"
+   },
+   {
+    "id": "16-24",
+    "ja": "私たちは会う前に何度もメールをやりとりしていた。",
+    "en": "We had exchanged emails many times before we met."
+   },
+   {
+    "id": "16-25",
+    "ja": "パーティーが始まるまでに料理は全部できていた。",
+    "en": "All the food had been prepared by the time the party started."
+   },
+   {
+    "id": "16-26",
+    "ja": "彼女は2時間ずっとピアノを練習している。",
+    "en": "She's been practicing the piano for two hours."
+   },
+   {
+    "id": "16-27",
+    "ja": "私は彼が引っ越したことを知らなかった。",
+    "en": "I didn't know that he had moved."
+   },
+   {
+    "id": "16-28",
+    "ja": "彼は走ってきたので息が切れていた。",
+    "en": "He was out of breath because he had been running."
+   },
+   {
+    "id": "16-29",
+    "ja": "空港に着いて初めてパスポートを忘れたことに気づいた。",
+    "en": "I didn't realize I had forgotten my passport until I got to the airport."
+   },
+   {
+    "id": "16-30",
+    "ja": "私は一日中ずっとこの問題について考えている。",
+    "en": "I've been thinking about this problem all day."
+   }
+  ]
+ },
+ {
+  "level": 17,
+  "grammar": "分詞・後置修飾",
+  "questions": [
+   {
+    "id": "17-1",
+    "ja": "窓のそばに座っている女の子は妹です。",
+    "en": "The girl sitting by the window is my sister."
+   },
+   {
+    "id": "17-2",
+    "ja": "これは日本で作られた車です。",
+    "en": "This is a car made in Japan."
+   },
+   {
+    "id": "17-3",
+    "ja": "ベンチで寝ている男性を見て。",
+    "en": "Look at the man sleeping on the bench."
+   },
+   {
+    "id": "17-4",
+    "ja": "私は壊れた時計を直した。",
+    "en": "I fixed the broken watch."
+   },
+   {
+    "id": "17-5",
+    "ja": "英語で書かれた手紙を受け取った。",
+    "en": "I received a letter written in English."
+   },
+   {
+    "id": "17-6",
+    "ja": "公園で走っている犬はうちの犬です。",
+    "en": "The dog running in the park is mine."
+   },
+   {
+    "id": "17-7",
+    "ja": "私は中古の車を買った。",
+    "en": "I bought a used car."
+   },
+   {
+    "id": "17-8",
+    "ja": "ステージで歌っている人は誰ですか。",
+    "en": "Who is the person singing on the stage?"
+   },
+   {
+    "id": "17-9",
+    "ja": "これは多くの人に愛されている歌です。",
+    "en": "This is a song loved by many people."
+   },
+   {
+    "id": "17-10",
+    "ja": "彼は驚いた顔で私を見た。",
+    "en": "He looked at me with a surprised face."
+   },
+   {
+    "id": "17-11",
+    "ja": "冷凍のピザを温めた。",
+    "en": "I heated up a frozen pizza."
+   },
+   {
+    "id": "17-12",
+    "ja": "ドアの前に立っている男性を知っていますか。",
+    "en": "Do you know the man standing in front of the door?"
+   },
+   {
+    "id": "17-13",
+    "ja": "フランス語で話されている映画を見た。",
+    "en": "I watched a movie spoken in French."
+   },
+   {
+    "id": "17-14",
+    "ja": "私は割れたガラスに気をつけた。",
+    "en": "I was careful of the broken glass."
+   },
+   {
+    "id": "17-15",
+    "ja": "道を渡っている子どもたちに注意して。",
+    "en": "Watch out for the children crossing the street."
+   },
+   {
+    "id": "17-16",
+    "ja": "これは祖母から送られてきたりんごです。",
+    "en": "These are apples sent from my grandmother."
+   },
+   {
+    "id": "17-17",
+    "ja": "私は沸騰しているお湯にパスタを入れた。",
+    "en": "I put the pasta into the boiling water."
+   },
+   {
+    "id": "17-18",
+    "ja": "カウンターで働いている女性が手伝ってくれた。",
+    "en": "The woman working at the counter helped me."
+   },
+   {
+    "id": "17-19",
+    "ja": "彼は疲れた様子で帰ってきた。",
+    "en": "He came home looking tired."
+   },
+   {
+    "id": "17-20",
+    "ja": "私は昨日盗まれた自転車を見つけた。",
+    "en": "I found the bike that was stolen yesterday."
+   },
+   {
+    "id": "17-21",
+    "ja": "音楽を聴きながら勉強した。",
+    "en": "I studied while listening to music."
+   },
+   {
+    "id": "17-22",
+    "ja": "彼女は笑いながら部屋に入ってきた。",
+    "en": "She came into the room laughing."
+   },
+   {
+    "id": "17-23",
+    "ja": "英語を話している学生たちのグループがいた。",
+    "en": "There was a group of students speaking English."
+   },
+   {
+    "id": "17-24",
+    "ja": "私は焼きたてのパンが大好きです。",
+    "en": "I love freshly baked bread."
+   },
+   {
+    "id": "17-25",
+    "ja": "母が作った料理はいつもおいしい。",
+    "en": "The food made by my mother is always delicious."
+   },
+   {
+    "id": "17-26",
+    "ja": "電話で話している男性は私の上司です。",
+    "en": "The man talking on the phone is my boss."
+   },
+   {
+    "id": "17-27",
+    "ja": "散歩していると、昔の友達に会った。",
+    "en": "While I was taking a walk, I ran into an old friend."
+   },
+   {
+    "id": "17-28",
+    "ja": "落ち葉で覆われた道を歩いた。",
+    "en": "I walked along a road covered with fallen leaves."
+   },
+   {
+    "id": "17-29",
+    "ja": "私は興奮して眠れなかった。",
+    "en": "I was so excited that I couldn't sleep."
+   },
+   {
+    "id": "17-30",
+    "ja": "彼はソファに座ってテレビを見ていた。",
+    "en": "He was sitting on the sofa watching TV."
+   }
+  ]
+ },
+ {
+  "level": 18,
+  "grammar": "仮定法過去完了",
+  "questions": [
+   {
+    "id": "18-1",
+    "ja": "もっと早く出ていれば電車に間に合ったのに。",
+    "en": "If I had left earlier, I would have caught the train."
+   },
+   {
+    "id": "18-2",
+    "ja": "もし知っていたら、あなたに言ったのに。",
+    "en": "If I had known, I would have told you."
+   },
+   {
+    "id": "18-3",
+    "ja": "もっと勉強していれば、試験に受かったのに。",
+    "en": "If I had studied harder, I would have passed the exam."
+   },
+   {
+    "id": "18-4",
+    "ja": "あのとき彼女に会っていなかったら、今の私はいない。",
+    "en": "If I hadn't met her then, I wouldn't be who I am now."
+   },
+   {
+    "id": "18-5",
+    "ja": "傘を持ってくればよかった。",
+    "en": "I wish I had brought an umbrella."
+   },
+   {
+    "id": "18-6",
+    "ja": "もし昨日雨が降っていなかったら、ピクニックに行けたのに。",
+    "en": "If it hadn't rained yesterday, we could have gone on a picnic."
+   },
+   {
+    "id": "18-7",
+    "ja": "あんなことを言わなければよかった。",
+    "en": "I wish I hadn't said that."
+   },
+   {
+    "id": "18-8",
+    "ja": "もしあなたが手伝ってくれなかったら、終わらなかっただろう。",
+    "en": "If you hadn't helped me, I wouldn't have finished."
+   },
+   {
+    "id": "18-9",
+    "ja": "もっと早く寝ていれば、寝坊しなかったのに。",
+    "en": "If I had gone to bed earlier, I wouldn't have overslept."
+   },
+   {
+    "id": "18-10",
+    "ja": "彼のアドバイスを聞いておけばよかった。",
+    "en": "I should have listened to his advice."
+   },
+   {
+    "id": "18-11",
+    "ja": "もし道に迷わなかったら、時間通りに着いていたのに。",
+    "en": "If I hadn't gotten lost, I would have arrived on time."
+   },
+   {
+    "id": "18-12",
+    "ja": "子どもの頃にピアノを習っておけばよかった。",
+    "en": "I wish I had learned the piano when I was a child."
+   },
+   {
+    "id": "18-13",
+    "ja": "もし彼が来ると知っていたら、もっと料理を作ったのに。",
+    "en": "If I had known he was coming, I would have made more food."
+   },
+   {
+    "id": "18-14",
+    "ja": "そんなに食べなければよかった。",
+    "en": "I shouldn't have eaten so much."
+   },
+   {
+    "id": "18-15",
+    "ja": "もしあの電車に乗っていたら、事故にあっていたかもしれない。",
+    "en": "If I had taken that train, I might have been in the accident."
+   },
+   {
+    "id": "18-16",
+    "ja": "写真を撮っておけばよかった。",
+    "en": "I wish I had taken a picture."
+   },
+   {
+    "id": "18-17",
+    "ja": "もし地図を持っていたら、迷わなかっただろう。",
+    "en": "If I had had a map, I wouldn't have gotten lost."
+   },
+   {
+    "id": "18-18",
+    "ja": "もっと早く病院に行くべきだった。",
+    "en": "I should have gone to the hospital earlier."
+   },
+   {
+    "id": "18-19",
+    "ja": "もしあのとき彼女に話しかけていたら、どうなっていただろう。",
+    "en": "What would have happened if I had talked to her then?"
+   },
+   {
+    "id": "18-20",
+    "ja": "もしチケットを予約していたら、そのコンサートに行けたのに。",
+    "en": "If I had booked a ticket, I could have gone to the concert."
+   },
+   {
+    "id": "18-21",
+    "ja": "あの家を買っておけばよかった。",
+    "en": "I wish I had bought that house."
+   },
+   {
+    "id": "18-22",
+    "ja": "もし目覚ましが鳴っていたら、遅刻しなかったのに。",
+    "en": "If my alarm had gone off, I wouldn't have been late."
+   },
+   {
+    "id": "18-23",
+    "ja": "もっと注意していれば、財布をなくさなかったのに。",
+    "en": "If I had been more careful, I wouldn't have lost my wallet."
+   },
+   {
+    "id": "18-24",
+    "ja": "もう少し待っていればよかった。",
+    "en": "I should have waited a little longer."
+   },
+   {
+    "id": "18-25",
+    "ja": "もしあなたがいなかったら、私はあきらめていただろう。",
+    "en": "Without you, I would have given up."
+   },
+   {
+    "id": "18-26",
+    "ja": "彼にもっと優しくしておけばよかった。",
+    "en": "I wish I had been nicer to him."
+   },
+   {
+    "id": "18-27",
+    "ja": "もし昨日電話をくれていたら、迎えに行ったのに。",
+    "en": "If you had called me yesterday, I would have picked you up."
+   },
+   {
+    "id": "18-28",
+    "ja": "もっと早く始めていれば、今頃終わっていたのに。",
+    "en": "If I had started earlier, I would be done by now."
+   },
+   {
+    "id": "18-29",
+    "ja": "コートを着てくればよかった。",
+    "en": "I should have worn a coat."
+   },
+   {
+    "id": "18-30",
+    "ja": "もしそのニュースを見ていなかったら、何も知らなかっただろう。",
+    "en": "If I hadn't seen the news, I wouldn't have known anything."
+   }
+  ]
+ },
+ {
+  "level": 19,
+  "grammar": "句動詞・口語表現",
+  "questions": [
+   {
+    "id": "19-1",
+    "ja": "その計画、やめることにしたよ。",
+    "en": "I decided to give up on that plan."
+   },
+   {
+    "id": "19-2",
+    "ja": "後で折り返し電話するね。",
+    "en": "I'll call you back later."
+   },
+   {
+    "id": "19-3",
+    "ja": "この書類に記入してください。",
+    "en": "Please fill out this form."
+   },
+   {
+    "id": "19-4",
+    "ja": "彼とはうまくやっています。",
+    "en": "I get along well with him."
+   },
+   {
+    "id": "19-5",
+    "ja": "最近、甘いものを控えています。",
+    "en": "I've been cutting down on sweets lately."
+   },
+   {
+    "id": "19-6",
+    "ja": "ちょっと様子を見てみよう。",
+    "en": "Let's wait and see."
+   },
+   {
+    "id": "19-7",
+    "ja": "会議は来週に延期された。",
+    "en": "The meeting was put off until next week."
+   },
+   {
+    "id": "19-8",
+    "ja": "子どもの頃、祖母に育てられた。",
+    "en": "I was brought up by my grandmother."
+   },
+   {
+    "id": "19-9",
+    "ja": "その言葉の意味を調べた。",
+    "en": "I looked up the meaning of the word."
+   },
+   {
+    "id": "19-10",
+    "ja": "寝坊しちゃった。",
+    "en": "I overslept."
+   },
+   {
+    "id": "19-11",
+    "ja": "駅で昔の友達にばったり会った。",
+    "en": "I ran into an old friend at the station."
+   },
+   {
+    "id": "19-12",
+    "ja": "試着してもいいですか。",
+    "en": "Can I try it on?"
+   },
+   {
+    "id": "19-13",
+    "ja": "ちょっと寄っていかない？",
+    "en": "Do you want to stop by?"
+   },
+   {
+    "id": "19-14",
+    "ja": "タバコをやめたほうがいいよ。",
+    "en": "You should quit smoking."
+   },
+   {
+    "id": "19-15",
+    "ja": "彼女の話にはついていけなかった。",
+    "en": "I couldn't keep up with her story."
+   },
+   {
+    "id": "19-16",
+    "ja": "明日、迎えに行くよ。",
+    "en": "I'll pick you up tomorrow."
+   },
+   {
+    "id": "19-17",
+    "ja": "もう我慢できない。",
+    "en": "I can't put up with it anymore."
+   },
+   {
+    "id": "19-18",
+    "ja": "その件は私に任せて。",
+    "en": "Leave it to me."
+   },
+   {
+    "id": "19-19",
+    "ja": "ついに夢がかなった。",
+    "en": "My dream finally came true."
+   },
+   {
+    "id": "19-20",
+    "ja": "気にしないで。",
+    "en": "Never mind."
+   },
+   {
+    "id": "19-21",
+    "ja": "あの映画、すごくよかったよ。見る価値あり。",
+    "en": "That movie was great. It's worth watching."
+   },
+   {
+    "id": "19-22",
+    "ja": "電気を消してもらえる？",
+    "en": "Can you turn off the light?"
+   },
+   {
+    "id": "19-23",
+    "ja": "雨のせいで試合が中止になった。",
+    "en": "The game was called off because of the rain."
+   },
+   {
+    "id": "19-24",
+    "ja": "彼はいつも約束をすっぽかす。",
+    "en": "He always stands me up."
+   },
+   {
+    "id": "19-25",
+    "ja": "ちょっと待って、今思い出すから。",
+    "en": "Hold on, let me think."
+   },
+   {
+    "id": "19-26",
+    "ja": "その案、いいね。乗った！",
+    "en": "That sounds great. I'm in!"
+   },
+   {
+    "id": "19-27",
+    "ja": "最近どう？",
+    "en": "How's it going?"
+   },
+   {
+    "id": "19-28",
+    "ja": "仕事が山積みで手が回らない。",
+    "en": "I'm swamped with work."
+   },
+   {
+    "id": "19-29",
+    "ja": "彼の冗談で場が和んだ。",
+    "en": "His joke broke the ice."
+   },
+   {
+    "id": "19-30",
+    "ja": "今日はこの辺で終わりにしよう。",
+    "en": "Let's call it a day."
+   }
+  ]
+ },
+ {
+  "level": 20,
+  "grammar": "複数の文法を組み合わせた長い文",
+  "questions": [
+   {
+    "id": "20-1",
+    "ja": "先週買った本を読み終えたら、あなたに貸してあげるね。",
+    "en": "When I finish reading the book I bought last week, I'll lend it to you."
+   },
+   {
+    "id": "20-2",
+    "ja": "もし明日晴れたら、ずっと行きたかったカフェに行こうと思っています。",
+    "en": "If it's sunny tomorrow, I'm thinking of going to the cafe I've always wanted to visit."
+   },
+   {
+    "id": "20-3",
+    "ja": "駅で会った女性は、私が10年前に働いていた店の店長だった。",
+    "en": "The woman I met at the station was the manager of the store where I worked ten years ago."
+   },
+   {
+    "id": "20-4",
+    "ja": "もっと早く英語を勉強し始めていれば、今ごろもっと話せるようになっていたのに。",
+    "en": "If I had started studying English earlier, I would be able to speak it better by now."
+   },
+   {
+    "id": "20-5",
+    "ja": "彼がなぜ急に会社を辞めたのか、誰も知らないみたいです。",
+    "en": "It seems that nobody knows why he suddenly quit his job."
+   },
+   {
+    "id": "20-6",
+    "ja": "母に頼まれていた牛乳を買うのを、すっかり忘れていた。",
+    "en": "I completely forgot to buy the milk my mother had asked me to get."
+   },
+   {
+    "id": "20-7",
+    "ja": "昨日見た映画は、思っていたよりずっと面白くて、もう一度見たくなった。",
+    "en": "The movie I saw yesterday was much more interesting than I expected, and it made me want to see it again."
+   },
+   {
+    "id": "20-8",
+    "ja": "週末は家でゆっくりするつもりだったけど、友達に誘われて買い物に行った。",
+    "en": "I was going to relax at home on the weekend, but my friend invited me to go shopping."
+   },
+   {
+    "id": "20-9",
+    "ja": "そのレストランは予約しないと入れないほど人気があるらしい。",
+    "en": "I heard that restaurant is so popular that you can't get in without a reservation."
+   },
+   {
+    "id": "20-10",
+    "ja": "もし時間があったら、駅の近くに新しくできたパン屋に寄ってみて。",
+    "en": "If you have time, try stopping by the new bakery near the station."
+   },
+   {
+    "id": "20-11",
+    "ja": "子どもの頃によく遊んだ公園が、駐車場になっていて驚いた。",
+    "en": "I was surprised that the park where I often played as a child had become a parking lot."
+   },
+   {
+    "id": "20-12",
+    "ja": "雨が降り出す前に帰ったほうがいいと言われたので、早めに店を出た。",
+    "en": "I was told I should go home before it started raining, so I left the store early."
+   },
+   {
+    "id": "20-13",
+    "ja": "彼女が作ってくれたケーキがおいしすぎて、レシピを教えてもらった。",
+    "en": "The cake she made for me was so good that I asked her for the recipe."
+   },
+   {
+    "id": "20-14",
+    "ja": "私が初めて日本に来た外国人の友達を案内した場所は、浅草でした。",
+    "en": "The first place I showed my foreign friend who came to Japan was Asakusa."
+   },
+   {
+    "id": "20-15",
+    "ja": "この3年間ずっと使っているスマホが、最近よく固まるようになった。",
+    "en": "The phone I've been using for the past three years has been freezing a lot lately."
+   },
+   {
+    "id": "20-16",
+    "ja": "道に迷っていたおばあさんを、駅まで連れて行ってあげた。",
+    "en": "I took an old woman who was lost to the station."
+   },
+   {
+    "id": "20-17",
+    "ja": "何を食べるか決められなかったので、店員さんにおすすめを聞いた。",
+    "en": "I couldn't decide what to eat, so I asked the staff for a recommendation."
+   },
+   {
+    "id": "20-18",
+    "ja": "もしあのとき勇気を出して話しかけていなかったら、彼とは友達になれなかっただろう。",
+    "en": "If I hadn't found the courage to talk to him then, we wouldn't have become friends."
+   },
+   {
+    "id": "20-19",
+    "ja": "旅行中に撮った写真を見ると、楽しかったことを思い出す。",
+    "en": "Looking at the pictures I took during the trip reminds me of the fun times."
+   },
+   {
+    "id": "20-20",
+    "ja": "彼は疲れていたにもかかわらず、引っ越しを手伝いに来てくれた。",
+    "en": "Even though he was tired, he came to help me move."
+   },
+   {
+    "id": "20-21",
+    "ja": "来月引っ越す予定なので、使わなくなった家具を売ろうと思っている。",
+    "en": "Since I'm moving next month, I'm thinking of selling the furniture I don't use anymore."
+   },
+   {
+    "id": "20-22",
+    "ja": "電車が遅れていたせいで、楽しみにしていたコンサートの最初を見逃した。",
+    "en": "Because the train was delayed, I missed the beginning of the concert I had been looking forward to."
+   },
+   {
+    "id": "20-23",
+    "ja": "最近始めたヨガのおかげで、前よりよく眠れるようになった。",
+    "en": "Thanks to the yoga I started recently, I can sleep better than before."
+   },
+   {
+    "id": "20-24",
+    "ja": "今朝、家を出たときに鍵をかけたかどうか思い出せなくて不安だ。",
+    "en": "I'm worried because I can't remember whether I locked the door when I left this morning."
+   },
+   {
+    "id": "20-25",
+    "ja": "英語が話せたら、海外旅行がもっと楽しくなると思う。",
+    "en": "I think traveling abroad would be more fun if I could speak English."
+   },
+   {
+    "id": "20-26",
+    "ja": "友達が勧めてくれたドラマを見始めたら、止まらなくなって朝まで見てしまった。",
+    "en": "Once I started watching the drama my friend recommended, I couldn't stop and watched it until morning."
+   },
+   {
+    "id": "20-27",
+    "ja": "もう少し安ければ、ずっと欲しかったあのカメラを買うのに。",
+    "en": "If it were a little cheaper, I would buy the camera I've always wanted."
+   },
+   {
+    "id": "20-28",
+    "ja": "父が若い頃に住んでいた町を、一緒に訪れることになった。",
+    "en": "My father and I are going to visit the town where he lived when he was young."
+   },
+   {
+    "id": "20-29",
+    "ja": "大事な話があると言われて、何を言われるのか一日中気になっていた。",
+    "en": "I was told there was something important to talk about, and I wondered all day what it would be."
+   },
+   {
+    "id": "20-30",
+    "ja": "来年までに、英語で日常会話ができるようになっていたい。",
+    "en": "I want to be able to have everyday conversations in English by next year."
+   }
+  ]
+ }
+]

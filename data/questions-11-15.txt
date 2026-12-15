@@ -1,0 +1,155 @@
+# 11|受動態
+この寺は600年前に建てられた。|This temple was built 600 years ago.
+この本は多くの人に読まれている。|This book is read by many people.
+英語は世界中で話されている。|English is spoken all over the world.
+私の自転車が盗まれた。|My bike was stolen.
+その店は月曜日は閉まっています。|The store is closed on Mondays.
+このケーキは母によって作られた。|This cake was made by my mother.
+私はパーティーに招待された。|I was invited to the party.
+その試合は雨で中止された。|The game was canceled because of the rain.
+この写真は京都で撮られた。|This picture was taken in Kyoto.
+彼は友達に「ケン」と呼ばれている。|He's called Ken by his friends.
+窓が割られていた。|The window was broken.
+その映画は日本でとても人気がある。|That movie is very popular in Japan.
+私は雨に降られた。|I got caught in the rain.
+このワインはフランスで作られている。|This wine is made in France.
+その会議は来週開かれる予定です。|The meeting will be held next week.
+私の名前が呼ばれた。|My name was called.
+この部屋は毎日掃除されている。|This room is cleaned every day.
+私は彼の話に驚いた。|I was surprised by his story.
+その歌は若い人たちに愛されている。|That song is loved by young people.
+私の荷物はまだ届けられていない。|My package hasn't been delivered yet.
+その橋は今修理されているところです。|The bridge is being repaired now.
+私は道で外国人に話しかけられた。|I was spoken to by a foreigner on the street.
+その事故で3人がけがをした。|Three people were injured in the accident.
+私は結果にがっかりした。|I was disappointed with the result.
+この料理は何でできていますか。|What is this dish made of?
+彼女はそのニュースに興奮していた。|She was excited about the news.
+この道具はどうやって使われるのですか。|How is this tool used?
+空は雲で覆われていた。|The sky was covered with clouds.
+その店は30年前に開かれた。|The store was opened thirty years ago.
+私は子どもの頃、祖母に育てられた。|I was raised by my grandmother when I was a child.
+# 12|関係代名詞
+昨日会った人は私の先生です。|The person I met yesterday is my teacher.
+私には東京に住んでいる友達がいます。|I have a friend who lives in Tokyo.
+これは私が先週買った本です。|This is the book I bought last week.
+駅の近くにあるカフェに行きましょう。|Let's go to the cafe that is near the station.
+彼女が作ったケーキはとてもおいしかった。|The cake she made was really good.
+私は英語を話せる人を探しています。|I'm looking for someone who can speak English.
+これが私が生まれた町です。|This is the town where I was born.
+あなたが言ったことは本当ですか。|Is what you said true?
+赤いシャツを着ている男性は私の兄です。|The man who is wearing a red shirt is my brother.
+私が一番好きな食べ物はラーメンです。|The food I like best is ramen.
+昨日見た映画はとても感動的だった。|The movie I saw yesterday was very moving.
+私には父親が医者の友達がいます。|I have a friend whose father is a doctor.
+それが私が遅れた理由です。|That's the reason why I was late.
+私が欲しいのは新しいパソコンです。|What I want is a new computer.
+彼はいつも私を助けてくれる人です。|He's the person who always helps me.
+あなたが探していた鍵はこれですか。|Is this the key you were looking for?
+私たちが泊まったホテルは海の近くだった。|The hotel we stayed at was near the sea.
+彼女が勧めてくれた本を読みました。|I read the book she recommended.
+私が初めて彼に会った日を覚えています。|I remember the day when I first met him.
+そこで働いている人たちはみんな親切です。|The people who work there are all kind.
+これは私がずっと欲しかったバッグです。|This is the bag I've always wanted.
+彼が言ったことが理解できなかった。|I couldn't understand what he said.
+私が住んでいるアパートは駅から遠い。|The apartment I live in is far from the station.
+あなたが昨日話していた店はどこですか。|Where is the store you were talking about yesterday?
+私には犬を3匹飼っている姉がいます。|I have a sister who has three dogs.
+これは祖父がくれた時計です。|This is the watch my grandfather gave me.
+私たちがよく行くレストランが閉店した。|The restaurant we often go to has closed.
+彼は私が一番信頼している人です。|He's the person I trust the most.
+私が必要なのは少しの休みです。|What I need is a little rest.
+窓からの眺めが美しい部屋を予約しました。|I booked a room with a beautiful view from the window.
+# 13|間接疑問
+駅がどこか知っていますか。|Do you know where the station is?
+彼が何歳か知りません。|I don't know how old he is.
+今何時か教えてもらえますか。|Could you tell me what time it is?
+彼女がなぜ怒っているのかわからない。|I don't know why she is angry.
+このバスがどこに行くか知っていますか。|Do you know where this bus goes?
+彼がいつ来るか聞いてみます。|I'll ask him when he's coming.
+それがいくらだったか覚えていない。|I don't remember how much it was.
+何を注文すればいいか迷っています。|I'm not sure what to order.
+彼女が誰と話していたのか気になる。|I wonder who she was talking to.
+明日雨が降るかどうかわからない。|I don't know if it will rain tomorrow.
+どうやってここに来たのか教えてください。|Please tell me how you got here.
+彼がどこに住んでいるか知っていますか。|Do you know where he lives?
+その店が何時に閉まるか確認します。|I'll check what time the store closes.
+私は彼が本当のことを言っているのか疑問に思う。|I wonder if he's telling the truth.
+彼女が何を欲しがっているのかわからない。|I don't know what she wants.
+次の電車がいつ来るか知っていますか。|Do you know when the next train comes?
+あなたが何を言いたいのかわかります。|I know what you mean.
+この単語がどういう意味か教えてもらえますか。|Can you tell me what this word means?
+彼がなぜ会社を辞めたのか誰も知らない。|Nobody knows why he quit his job.
+どちらの道を行けばいいかわからない。|I don't know which way to go.
+彼女がいつ戻るか聞いておきます。|I'll ask when she'll be back.
+彼が何を考えているのか全然わからない。|I have no idea what he's thinking.
+このパーティーに何人来るか知っていますか。|Do you know how many people are coming to this party?
+鍵をどこに置いたか思い出せない。|I can't remember where I put my keys.
+彼女が来るかどうか確かめてください。|Please check whether she's coming.
+それがどれくらいかかるか教えてください。|Please tell me how long it will take.
+私たちがどこで会ったか覚えていますか。|Do you remember where we met?
+誰がこの絵を描いたのか知りたい。|I want to know who painted this picture.
+彼がどうやってそれをしたのか不思議です。|I wonder how he did that.
+何が起きたのか説明してもらえますか。|Could you explain what happened?
+# 14|使役・知覚動詞
+母は私に部屋を掃除させた。|My mother made me clean my room.
+私は彼に手伝ってもらった。|I had him help me.
+両親は私に一人暮らしをさせてくれた。|My parents let me live alone.
+私は髪を切ってもらった。|I had my hair cut.
+彼女が歌っているのを聞いた。|I heard her singing.
+私は彼が家に入るのを見た。|I saw him enter the house.
+ちょっと考えさせてください。|Let me think about it.
+彼の話は私を笑わせた。|His story made me laugh.
+私は車を修理してもらった。|I had my car repaired.
+誰かが私の名前を呼ぶのが聞こえた。|I heard someone call my name.
+先生は私たちに宿題を出させた。|The teacher made us hand in our homework.
+自己紹介させてください。|Let me introduce myself.
+私は地面が揺れるのを感じた。|I felt the ground shake.
+父は私に車を使わせてくれた。|My father let me use his car.
+この映画は私を悲しい気持ちにさせた。|This movie made me feel sad.
+私は彼が道を渡っているのを見た。|I saw him crossing the street.
+私は写真を撮ってもらった。|I had my picture taken.
+彼女は子どもたちを外で遊ばせた。|She let the children play outside.
+誰かがドアをノックするのが聞こえた。|I heard someone knocking on the door.
+私は弟に荷物を運ばせた。|I made my brother carry the bags.
+何かあったら知らせてください。|Let me know if anything happens.
+私は彼女が泣いているのに気づいた。|I noticed her crying.
+私はスマホの画面を直してもらった。|I got my phone screen fixed.
+上司は私を早く帰らせてくれた。|My boss let me go home early.
+私は猫が窓から飛び出すのを見た。|I saw the cat jump out of the window.
+その歌を聞くといつも元気になる。|That song always makes me feel better.
+私は息子に野菜を食べさせようとした。|I tried to get my son to eat vegetables.
+私は何かが焦げているにおいがした。|I smelled something burning.
+彼は私を1時間待たせた。|He kept me waiting for an hour.
+私は友達に駅まで送ってもらった。|I got my friend to drive me to the station.
+# 15|仮定法過去
+もっと時間があれば旅行するのに。|If I had more time, I would travel.
+もし私があなたなら、そうしないでしょう。|If I were you, I wouldn't do that.
+お金持ちだったらいいのに。|I wish I were rich.
+もし車があれば、ドライブに行けるのに。|If I had a car, I could go for a drive.
+英語がもっと上手に話せたらいいのに。|I wish I could speak English better.
+もし宝くじが当たったら、何をしますか。|What would you do if you won the lottery?
+もし時間があれば手伝うんだけど。|If I had time, I would help you.
+彼の電話番号を知っていれば、電話するのに。|If I knew his phone number, I would call him.
+もっと近くに住んでいればいいのに。|I wish I lived closer.
+もし雨が降っていなければ、散歩に行くのに。|If it weren't raining, I would go for a walk.
+もし鳥だったら、空を飛べるのに。|If I were a bird, I could fly.
+彼がここにいてくれたらいいのに。|I wish he were here.
+もし1日休みがあったら、一日中寝ていたい。|If I had a day off, I would sleep all day.
+もしどこにでも住めるとしたら、どこに住みますか。|If you could live anywhere, where would you live?
+猫を飼えたらいいのに。|I wish I could have a cat.
+もし私が背が高ければ、バスケットボールをするのに。|If I were taller, I would play basketball.
+もっと若ければ、留学するのに。|If I were younger, I would study abroad.
+明日が休みならいいのに。|I wish tomorrow were a holiday.
+もし彼女の住所を知っていたら、手紙を送るのに。|If I knew her address, I would send her a letter.
+もし魔法が使えたら、何をしたいですか。|What would you like to do if you could use magic?
+もっと料理が上手だったらいいのに。|I wish I were better at cooking.
+もしあなたが社長だったら、何を変えますか。|What would you change if you were the boss?
+もしもっと給料がよければ、その仕事を受けるのに。|If the pay were better, I would take the job.
+こんなに忙しくなければいいのに。|I wish I weren't so busy.
+もし彼が謝れば、許してあげるのに。|If he apologized, I would forgive him.
+もし犬が話せたら、何て言うだろう。|If dogs could talk, what would they say?
+彼女がもっと正直だったらいいのに。|I wish she were more honest.
+もし私に兄弟がいたら、もっと楽しいだろう。|If I had a brother, it would be more fun.
+もしタイムマシンがあったら、過去に戻りたい。|If I had a time machine, I would go back to the past.
+もし疲れていなければ、一緒に行くのに。|If I weren't tired, I would go with you.
